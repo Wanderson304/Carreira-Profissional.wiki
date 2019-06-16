@@ -21,6 +21,7 @@ Observações Técnicas
 Para Administrador de Banco de Dados
 - Domínio do MySQL, MongoDB e Cassandra.
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
+- Domínio do Amazon DynamoDB (Serviço gerenciável de Banco de Dados NoSQL)
 
 Para Engenharia de Dados
 - Domínio do Amazon Analises (Serviços de Analises de Dados) 
@@ -31,6 +32,7 @@ Para Engenharia de Dados
 Para Infraestrutura e de Dados
 - Domínio da Nuvem Amazon focado em Engenharia de Dados.
 - Habilidade da Nuvem Azure focado em Engenharia de Dados
+- Habilidade com Linux CentOS
 
 Observações Gerais
 - Focar na nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis 
