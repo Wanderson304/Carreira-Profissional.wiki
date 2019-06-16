@@ -16,7 +16,7 @@ Armazenamento e Processamento em Nuvem Azure - [Data Science Academy](https://ww
 Engenharia de Dados com Hadoop e Spark - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
 Formação Engenheiro de Dados - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
 
-Observações.
+Observações Técnicas
   
 Para Administrador de Banco de Dados
 - Domínio do MySQL, MongoDB e Cassandra.
@@ -31,6 +31,10 @@ Para Engenharia de Dados
 Para Infraestrutura e de Dados
 - Domínio da Nuvem Amazon focado em Engenharia de Dados.
 - Habilidade da Nuvem Azure focado em Engenharia de Dados
+
+Observações Gerais
+- Focar na nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis 
+e escaláveis para construir grandes aplicações de Dados Distribuídos.
 
 
 
