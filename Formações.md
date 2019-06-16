@@ -1,0 +1,38 @@
+Cursos necessário para adquirir conhecimento em Administração e Engenharia de Dados.
+
+Cursos Superiores <br>
+
+Graduação em Analises de estemas - UNINOVE - OK <br>
+Pós-graduação em Engenharia de Software - UNICIV - OK <br>
+Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento.
+    
+     Até aqui Domínio em Administração de MySQL, MongoDB e Cassandra. Busque se alocar.
+     Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz, você deve está cansado.
+     Caso contrario siga o caminho e se não der certo morra tentando.
+
+Cursos Técnicos
+
+Armazenamento e Processamento em Nuvem - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
+Engenharia de Dados com Hadoop e Spark - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
+Formação Engenheiro de Dados - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
+
+Observações.
+  
+Para Administrador de Banco de Dados
+- Domínio do MySQL, MongoDB e Cassandra.
+- Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
+- Domínio do Amazon Analises (Serviços de Analises de Dados) 
+
+Para Engenharia de Dados
+- Fortes habilidades em SQL (Para consultas em diversos bancos e armazéns de Dados)
+- Fortes habilidades em JavaScript (Para trabalhar com MongoDB e DynamoDB)
+- Forte habilidades em Python (Para aplicar a Engenharia de Dados)
+
+Para Serviços
+- Domínio da Nuvem Amazon focado em Engenharia de Dados.
+- Habilidade da Nuvem Azure focado em Engenharia de Dados
+
+
+
+
+
