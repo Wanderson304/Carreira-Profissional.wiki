@@ -39,6 +39,7 @@ Para Infraestrutura e de Dados
 Observações Gerais
 - Focar na nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis, necessários 
 e escaláveis para construir grandes aplicações de Big data.
+- Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados.
 
 
 
