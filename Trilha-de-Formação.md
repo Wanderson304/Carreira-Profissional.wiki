@@ -7,8 +7,8 @@ Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento.
     
      Até aqui Domínio em Administração de MySQL, MongoDB e Cassandra. Busque se alocar.
-     Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz, <br> você deve está cansado.
-     Caso contrario siga o caminho e se não der certo morra tentando.
+     Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz,
+     você deve está cansado. Caso contrario siga o caminho e se não der certo morra tentando.
 
 Cursos Técnicos
 
