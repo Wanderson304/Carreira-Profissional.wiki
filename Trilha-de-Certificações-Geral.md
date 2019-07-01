@@ -11,11 +11,17 @@ OCP
 - 1Z0-873 – MySQL 5 Database Administrator Certified Professional Exam, Part I
 - 1Z0-874 – MySQL 5 Database Administrator Certified Professional Exam, Part II
 
+ORACLE
+
+OCA 
+Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
+Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
+
 Linux 
 - LPI Linux Essentials <br>
   Exame 010-150
 
-- LPIC-1 Administrador do Sistema <br>
+- LPIC-1 Administrador de Sistema <br>
   Exame 101-400<br>
   Exame 102-400
 
