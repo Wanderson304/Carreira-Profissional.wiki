@@ -5,17 +5,17 @@ MongoDB
 MySQL 
 
 OCA 
-- 1Z0-870 – MySQL 5 Certified Associate Exam
+- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
 
 OCP
-- 1Z0-873 – MySQL 5 Database Administrator Certified Professional Exam, Part I
-- 1Z0-874 – MySQL 5 Database Administrator Certified Professional Exam, Part II
+- Prova 1Z0-873 – MySQL 5 Database Administrator Certified Professional Exam, Part I
+- Prova 1Z0-874 – MySQL 5 Database Administrator Certified Professional Exam, Part II
 
 ORACLE
 
 OCA 
-Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
-Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
+- Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
+- Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
 
 Linux 
 - LPI Linux Essentials <br>
