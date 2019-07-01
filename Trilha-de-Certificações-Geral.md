@@ -31,5 +31,5 @@ Amazom Web Service
   https://aws.amazon.com/training/path-cloudpractitioner/ <br><br>
  - AWS Certified Solutions Architect - Associate <br>
   https://aws.amazon.com/training/path-architecting/ <br><br>
- - AWS Certified Solutions Architect - Profissional <br>
-  https://aws.amazon.com/training/path-architecting/
+ - AWS Certified Big Data – Specialty<br>
+https://aws.amazon.com/pt/certification/certified-big-data-specialty/ - Foco em Banco de Dados
