@@ -19,7 +19,7 @@ Formação Engenheiro de Dados - [Data Science Academy](https://www.datasciencea
 Observações Técnicas
   
 Para Administrador de Banco de Dados
-- Domínio do MySQL, MongoDB e Cassandra.
+- Domínio do MySQL, ORACLE, MongoDB e Cassandra.
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
 - Domínio do Amazon DynamoDB (Serviço gerenciável de Banco de Dados NoSQL)
 
