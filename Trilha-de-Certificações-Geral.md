@@ -1,5 +1,11 @@
 BACO DE DADOS
 
+SQL Server 
+
+MTA/MCP
+- MTA - Database Fundamentals - Prova 98-364
+- MCP - Administração de uma infraestrutura de banco de dados SQL - Prova 70-764 
+
 ORACLE
 
 OCA 
@@ -9,14 +15,7 @@ OCA
 MySQL 
 
 OCA 
-
 - Prova 1Z0-870 – MySQL 5 Certified Associate Exam
-
-SQL Server 
-
-MTA/MCP
-- MTA - Database Fundamentals - Prova 98-364
-- MCP - Administração de uma infraestrutura de banco de dados SQL - Prova 70-764 
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
