@@ -15,8 +15,8 @@ OCA
 - Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
 
 MTA/MCP
-MTA - Database Fundamentals - Prova 98-364
-MCP - Administração de uma infraestrutura de banco de dados SQL - 
+- MTA - Database Fundamentals - Prova 98-364
+- MCP - Administração de uma infraestrutura de banco de dados SQL - Prova 70-764 
 
 Linux 
 - LPI Linux Essentials <br>
