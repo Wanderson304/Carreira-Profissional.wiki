@@ -1,18 +1,16 @@
-
-MongoDB
-- MongoDB Certified DBA Associate (**Em observação**)
-
-MySQL 
-
-OCA 
-
-- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
+BACO DE DADOS
 
 ORACLE
 
 OCA 
 - Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
 - Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
+
+MySQL 
+
+OCA 
+
+- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
 
 SQL Server 
 
@@ -21,6 +19,8 @@ MTA/MCP
 - MCP - Administração de uma infraestrutura de banco de dados SQL - Prova 70-764 
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
+
+SISTEMAS OPERACIONAIS E NUVEM
 
 Linux 
 - LPI Linux Essentials <br>
