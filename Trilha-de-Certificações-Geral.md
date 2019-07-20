@@ -5,11 +5,8 @@ MongoDB
 MySQL 
 
 OCA 
-- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
 
-OCP
-- Prova 1Z0-873 – MySQL 5 Database Administrator Certified Professional Exam, Part I
-- Prova 1Z0-874 – MySQL 5 Database Administrator Certified Professional Exam, Part II
+- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
 
 ORACLE
 
@@ -27,9 +24,8 @@ Linux
 
 Amazom Web Service 
  
- - AWS Certified Cloud Pratitioner <br>
-  https://aws.amazon.com/training/path-cloudpractitioner/ <br><br>
- - AWS Certified Solutions Architect - Associate <br>
-  https://aws.amazon.com/training/path-architecting/ <br><br>
- - AWS Certified Big Data – Specialty<br>
-https://aws.amazon.com/pt/certification/certified-big-data-specialty/ - Foco em Banco de Dados
+- [AWS Certified Cloud Pratitioner](https://aws.amazon.com/training/path-cloudpractitioner/) <br><br>
+- [AWS Certified SysOps Administrator – Associate](https://aws.amazon.com/pt/training/path-operations/) <br><br>
+- [AWS Certified Big Data – Specialty](https://aws.amazon.com/pt/certification/certified-big-data-specialty/) - **Foco em Banco de Dados** <br><br>
+ - [AWS Certified Solutions Architect - Associate](https://aws.amazon.com/training/path-architecting/)
+ 
