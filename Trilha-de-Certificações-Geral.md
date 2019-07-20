@@ -1,6 +1,6 @@
 
 MongoDB
-- MongoDB Certified DBA Associate
+- MongoDB Certified DBA Associate (Em observação)
 
 MySQL 
 
