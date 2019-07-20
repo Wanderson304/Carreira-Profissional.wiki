@@ -14,6 +14,10 @@ OCA
 - Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
 - Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
 
+MTA/MCP
+MTA - Database Fundamentals - Prova 98-364
+MCP - Administração de uma infraestrutura de banco de dados SQL - 
+
 Linux 
 - LPI Linux Essentials <br>
   Exame 010-150
