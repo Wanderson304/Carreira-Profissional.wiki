@@ -32,7 +32,13 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 **Amazom Web Service**
  
 **Etapa 1**<br>
-- [AWS Certified Cloud Pratitioner](https://aws.amazon.com/training/path-cloudpractitioner/) <br><br>
-- [AWS Certified SysOps Administrator – Associate](https://aws.amazon.com/pt/training/path-operations/) <br><br>
-- [AWS Certified Solutions Architect - Associate](https://aws.amazon.com/training/path-architecting/)
- 
+
+1 - [AWS Certified Cloud Pratitioner](
+https://aws.amazon.com/training/path-cloudpractitioner/) <br>
+
+2 - [AWS Certified Solutions Architect - Associate](
+https://aws.amazon.com/training/path-architecting/) <br>
+
+3 - [AWS Certified Big Data – Specialty](
+https://aws.amazon.com/pt/certification/certified-big-data-specialty/) - **Foco em Banco de Dados**<br>
+
