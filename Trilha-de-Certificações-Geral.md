@@ -6,9 +6,10 @@ OCA
 - Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
 - Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
 
-OCP
-Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration
-Cursos -treinamento oficial da Oracle.
+OCP<br>
+- Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration<br>
+- Curso - Oracle Database 12c: Administration (Treinamento Oficial obrigatório)
+
 **SQL Server**
 
 MTA/MCP
@@ -42,6 +43,5 @@ https://aws.amazon.com/training/path-cloudpractitioner/) <br>
 2 - [AWS Certified Solutions Architect - Associate](
 https://aws.amazon.com/training/path-architecting/) <br>
 
-3 - [AWS Certified Big Data – Specialty](
-https://aws.amazon.com/pt/certification/certified-big-data-specialty/) - **Foco em Banco de Dados**<br>
+
 
