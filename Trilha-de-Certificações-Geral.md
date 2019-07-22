@@ -6,6 +6,9 @@ OCA
 - Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
 - Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
 
+OCP
+Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration
+Cursos -treinamento oficial da Oracle.
 **SQL Server**
 
 MTA/MCP
