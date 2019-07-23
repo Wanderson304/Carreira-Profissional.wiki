@@ -3,8 +3,11 @@
 **ORACLE**
 
 OCA 
-- Prova - 1Z0-047 – ORACLE DATABASE SQL EXPERT
-- Prova - 1Z0-062 – ORACLE DATABASE 12C: INSTALLATION AND ADMINISTRATION
+- Prova - 1Z0-061 – Oracle Database 12c: SQL Fundamentals
+- Prova - 1Z0-062 – Oracle Database 12c: Installation And Administration
+
+OCE SQL Expert
+- 1Z0-047 – Oracle Database SQL Expert
 
 OCP<br>
 - Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration<br>
