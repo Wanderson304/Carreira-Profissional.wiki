@@ -6,6 +6,8 @@ OCA
 - Prova - 1Z0-061 – Oracle Database 12c: SQL Fundamentals
 - Prova - 1Z0-062 – Oracle Database 12c: Installation And Administration
 
+OCE<br>
+
 OCE SQL Expert
 - 1Z0-047 – Oracle Database SQL Expert
 
