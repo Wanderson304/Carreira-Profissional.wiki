@@ -5,6 +5,7 @@ Cursos Superiores <br>
 Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - OK <br>
 Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento.
+Pós-Graduação MBA em Governança em TI - UNICIV - ...
     
      Até aqui Domínio em Administração de MySQL, MongoDB e Cassandra. Busque se alocar.
      Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz,
