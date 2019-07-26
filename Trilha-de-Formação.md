@@ -6,7 +6,7 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - OK <br>
 Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
-     Até aqui Domínio em Administração de MySQL, MongoDB e Cassandra. Busque se alocar.
+     Até aqui Domínio em Administração de ORACLE, SQL Server, MySQL e MongoDB. Busque se alocar.
      Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz,
      você deve está cansado. Caso contrario siga o caminho e se não der certo morra tentando.
 
@@ -18,7 +18,7 @@ Formação Engenheiro de Dados - [Data Science Academy](https://www.datasciencea
 Observações Técnicas
   
 Para Administrador de Banco de Dados
-- Domínio do MySQL, ORACLE, MongoDB.
+- Domínio do ORACLE, MySQL e MongoDB.
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
 
 Para Engenharia de Dados
