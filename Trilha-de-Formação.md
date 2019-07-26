@@ -5,7 +5,6 @@ Cursos Superiores <br>
 Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - OK <br>
 Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <br>
-Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação - Aguardando.
    
      Até aqui Domínio em Administração de MySQL, MongoDB e Cassandra. Busque se alocar.
      Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz,
@@ -42,7 +41,6 @@ e escaláveis para construir grandes aplicações de Big data.
 - Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados. Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
 
 
-
-
-
+Cursos em Observação.<br>
+Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação
 
