@@ -20,16 +20,14 @@ Observações Técnicas
 Para Administrador de Banco de Dados
 - Domínio do MySQL, ORACLE, MongoDB.
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
-- Domínio do Amazon DynamoDB (Serviço gerenciável de Banco de Dados NoSQL)
 
 Para Engenharia de Dados
 - Forte habilidades em Python (Para aplicar a Engenharia de Dados)
 - Domínio em SQL (Para consultas em diversos bancos e armazéns de Dados)
-- Fortes habilidades em JavaScript (Para trabalhar com MongoDB e DynamoDB)
+- Fortes habilidades em JavaScript (Para trabalhar com MongoDB)
 
 Para Infraestrutura e de Dados
 - Domínio da Nuvem Amazon. Foco em Engenharia de Dados.
-- Habilidade da Nuvem Azure. Foco em Engenharia de Dados
 - Habilidade com Linux CentOS e Oracle Linux 7
 
 Observações Gerais
