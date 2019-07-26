@@ -23,17 +23,14 @@ Para Administrador de Banco de Dados
 - Domínio do Amazon DynamoDB (Serviço gerenciável de Banco de Dados NoSQL)
 
 Para Engenharia de Dados
-- Domínio do Amazon Amazon Redshift (Armazenamento de Dados em Nuvem)
-- Domínio do Amazon EMR (Serviços para processamento de Big Data - Apache Spark e Hadoop)
 - Forte habilidades em Python (Para aplicar a Engenharia de Dados)
 - Domínio em SQL (Para consultas em diversos bancos e armazéns de Dados)
 - Fortes habilidades em JavaScript (Para trabalhar com MongoDB e DynamoDB)
 
-
 Para Infraestrutura e de Dados
 - Domínio da Nuvem Amazon. Foco em Engenharia de Dados.
 - Habilidade da Nuvem Azure. Foco em Engenharia de Dados
-- Habilidade com Linux CentOS
+- Habilidade com Linux CentOS e Oracle Linux 7
 
 Observações Gerais
 - Focar na nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis, necessários 
