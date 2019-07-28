@@ -38,4 +38,5 @@ e escaláveis para construir grandes aplicações de Big data.
 
 Cursos em Observação.<br>
 Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação
+Pós-Graduação MBA em Governança em TI
 
