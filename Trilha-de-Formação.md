@@ -36,7 +36,8 @@ e escaláveis para construir grandes aplicações de Big data.
 - Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados. Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
 
 
-Cursos em Observação.<br>
-Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação
-Pós-Graduação MBA em Governança em TI
+**Cursos em Observação.**<br>
+
+[Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação](https://uniciv.com.br/)<br>
+[Pós-Graduação MBA em Governança em TI](https://uniciv.com.br/)
 
