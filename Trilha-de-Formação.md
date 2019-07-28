@@ -38,7 +38,8 @@ e escaláveis para construir grandes aplicações de Big data.
 
 **Cursos em Observação.**<br>
 
-Realizar os cursos abaixo após ter se tornado DBA Junior.
+Realizar os cursos abaixo após ter se tornado DBA Junior.<br>
+
 [Pós-Graduação em Data Science aplicada a Gestão e Tecnologia da Informação](https://uniciv.com.br/)<br>
 [Pós-Graduação MBA em Governança em TI](https://uniciv.com.br/)
 
