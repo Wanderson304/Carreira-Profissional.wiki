@@ -31,10 +31,10 @@ Para Infraestrutura e de Dados
 - Habilidade com Linux CentOS e Oracle Linux 7
 
 Observações Gerais
-- Focar na nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis, necessários 
+- Focar nas Stacks Spark e Hadoop para Engenharia de Dados
+- Usar a nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis, necessários 
 e escaláveis para construir grandes aplicações de Big data.
 - Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados. Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
-
 
 **Cursos em Observação.**<br>
 
