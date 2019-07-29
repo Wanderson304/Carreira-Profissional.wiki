@@ -12,8 +12,8 @@ Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <
 
 Cursos Técnicos
 
-Engenharia de Dados com Hadoop e Spark - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
-Formação Engenheiro de Dados - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
+*Engenharia de Dados com Hadoop e Spark - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
+*Formação Engenheiro de Dados - [Data Science Academy](https://www.datascienceacademy.com.br/) <br>
 
 Observações Técnicas
   
