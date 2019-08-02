@@ -6,10 +6,8 @@ OCA
 - Prova - 1Z0-061 – Oracle Database 12c SQL Fundamentals
 - Prova - 1Z0-072 – Administração do Oracle Database 12c R2
 
-OCE<br>
-
-OCE SQL Expert
-- 1Z0-047 – Oracle Database SQL Expert
+OCA SQL
+- Prova - 1Z0-071 – Banco de Dados Oracle SQL 
 
 OCP<br>
 - Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration<br>
