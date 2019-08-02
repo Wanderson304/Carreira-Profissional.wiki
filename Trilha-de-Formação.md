@@ -35,7 +35,8 @@ Observações Gerais
 - Usar a nuvem da Amazon para Administração e Engenharia de Dados. 
   A plataforma oferece todos os componentes confiáveis, necessários e escaláveis para construir grandes 
   aplicações de Big data.
-- Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados. Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
+- Mantenha o foco na trilha Arquiteto AWS com foco em Administração e Engenharia de Dados.
+  Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
 
 **Cursos em Observação.**<br>
 
