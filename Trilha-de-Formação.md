@@ -18,22 +18,23 @@ Cursos Técnicos
 Observações Técnicas
   
 Para Administrador de Banco de Dados
-- Domínio do ORACLE, MySQL e MongoDB.
+- Domínio do ORACLE, SQL Server, MySQL e MongoDB.
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
 
 Para Engenharia de Dados
-- Forte habilidades em Python (Para aplicar a Engenharia de Dados)
+- Forte habilidades em Python (Para aplicar a Engenharia de Dados e Administração de Sistemas)
 - Domínio em SQL (Para consultas em diversos bancos e armazéns de Dados)
 - Fortes habilidades em JavaScript (Para trabalhar com MongoDB)
 
 Para Infraestrutura e de Dados
-- Domínio da Nuvem Amazon. Foco em Engenharia de Dados.
+- Domínio da Nuvem Amazon. Foco em Administração de Banco de Dados.
 - Habilidade com Linux CentOS e Oracle Linux 7
 
 Observações Gerais
 - Focar nas Stacks Spark e Hadoop para Engenharia de Dados
-- Usar a nuvem da Amazon para Engenharia de Dados. A plataforma oferece todos os componentes confiáveis, necessários 
-e escaláveis para construir grandes aplicações de Big data.
+- Usar a nuvem da Amazon para Administração e Engenharia de Dados. 
+  A plataforma oferece todos os componentes confiáveis, necessários e escaláveis para construir grandes 
+  aplicações de Big data.
 - Mantenha o foco na trilha Arquiteto AWS com foco em Engenharia de Dados. Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
 
 **Cursos em Observação.**<br>
