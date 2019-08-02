@@ -2,6 +2,9 @@
 
 **ORACLE**
 
+FUNDAMENTOS
+- Prova - 1Z0-006 - Oracle Database Foundations
+
 OCA 
 - Prova - 1Z0-061 – Oracle Database 12c SQL Fundamentals
 - Prova - 1Z0-072 – Administração do Oracle Database 12c R2
@@ -10,19 +13,21 @@ OCA SQL
 - Prova - 1Z0-071 – Banco de Dados Oracle SQL 
 
 OCP<br>
-- Prova - 1Z0-063 – Oracle Database 12C: Advanced Administration<br>
-- Curso - Oracle Database 12c: Administration (Treinamento Oficial obrigatório)
+- Curso - Oracle Database 12c R2: Workshop de Administração Ed 3 (Treinamento Oficial obrigatório)
+- Prova - 1Z0-073 - Administração Avançada do Oracle Database 12cR2<br>
 
 **SQL Server**
 
-MTA/MCP
-- MTA - Database Fundamentals - Prova 98-364
-- MCP - Administração de uma infraestrutura de banco de dados SQL - Prova 70-764 
+MTA
+- Prova - 98-364 - Database Fundamentals
+
+MCP
+- Prova - 70-764 - Administração de uma infraestrutura de banco de dados SQL 
 
 **MySQL** 
 
 OCA 
-- Prova 1Z0-870 – MySQL 5 Certified Associate Exam
+- Em observação.
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
