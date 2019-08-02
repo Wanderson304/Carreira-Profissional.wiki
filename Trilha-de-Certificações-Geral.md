@@ -4,7 +4,7 @@
 
 OCA 
 - Prova - 1Z0-061 – Oracle Database 12c: SQL Fundamentals
-- Prova - 1Z0-062 – Oracle Database 12c: Installation And Administration
+- Prova - 1Z0-072 – Administração do Oracle Database 12c R2
 
 OCE<br>
 
