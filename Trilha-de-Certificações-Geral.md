@@ -6,15 +6,15 @@ FUNDAMENTOS
 - Prova - 1Z0-006 - Oracle Database Foundations
 
 OCA 
-- Prova - 1Z0-061 – Oracle Database 12c SQL Fundamentals
-- Prova - 1Z0-072 – Administração do Oracle Database 12c R2
+- Prova - 1Z0-071 – Oracle Database SQL
+- Prova - 1Z0-062 – Oracle Database 12c Administration 
 
 OCA SQL
 - Prova - 1Z0-071 – Banco de Dados Oracle SQL 
 
-OCP<br>
-- Curso - Oracle Database 12c R2: Workshop de Administração Ed 3 (Treinamento Oficial obrigatório)
-- Prova - 1Z0-073 - Administração Avançada do Oracle Database 12cR2<br>
+OCP
+- Curso - Oracle Database 12c: Administration Workshop (Treinamento Oficial obrigatório)
+- Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
 **SQL Server**
 
