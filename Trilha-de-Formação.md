@@ -42,5 +42,5 @@ Observações Gerais
 Realizar os cursos abaixo após ter se tornado DBA Junior.<br>
 
 [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/)<br>
-[Gestão Ágil de Projetos](https://uniciv.com.br/)<br>
+[Pós-Graduação em Governança em Tecnologia da Informação](https://www.uninove.br/)<br>
 
