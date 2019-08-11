@@ -22,21 +22,20 @@ Para Administrador de Banco de Dados
 - Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem)
 
 Para Engenharia de Dados
-- Forte habilidades em Python (Para aplicar a Engenharia de Dados e Administração de Sistemas)
-- Domínio em SQL (Para consultas em diversos bancos e armazéns de Dados)
+- Forte habilidades em Python (Para aplicar a Administração de Sistemas e Engenharia de Dados)
+- Domínio em SQL e PL/SLQ (Para consultas em diversos bancos e armazéns de Dados)
 - Fortes habilidades em JavaScript (Para trabalhar com MongoDB)
 
 Para Infraestrutura e de Dados
 - Domínio da Nuvem Amazon. Foco em Administração de Banco de Dados.
-- Habilidade com Linux CentOS e Oracle Linux 7
+- Habilidade com Linux CentOS e Oracle Linux 7 para administrar Bancos de Dados.
 
 Observações Gerais
 - Focar nas Stacks Spark e Hadoop para Engenharia de Dados
 - Usar a nuvem da Amazon para Administração e Engenharia de Dados. 
-  A plataforma oferece todos os componentes confiáveis, necessários e escaláveis para construir grandes 
-  aplicações de Big data.
+  A plataforma oferece todos os componentes confiáveis, necessários e escaláveis para Administrar dados e construir aplicações de Big Data.
 - Mantenha o foco na trilha Arquiteto AWS com foco em Administração e Engenharia de Dados.
-  Você precisa desenhar uma boa estrutura para suportar suas aplicações de Engenharia de Dados.
+  Você precisa desenhar uma boa estrutura para suportar aplicações de Engenharia de Dados.
 
 **Cursos em Observação.**<br>
 
