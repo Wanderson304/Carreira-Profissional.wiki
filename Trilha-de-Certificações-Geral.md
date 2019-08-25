@@ -31,7 +31,7 @@ OCA
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
-**SISTEMAS OPERACIONAIS E NUVEM**
+**SISTEMAS OPERACIONAIS**
 
 **Linux**
 - LPI Linux Essentials <br>
@@ -40,6 +40,15 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 - LPIC-1 Administrador de Sistema <br>
   Exame 101-400<br>
   Exame 102-400
+
+**Windows Server**
+
+- MTA Windows Server<br>
+  Prova 98-365 Windows Server Administration Fundamentals
+
+- MCP Windows Server 2012<br>
+  Prova 70-411 Administração do Windows Server 2012
+
 
 
 
