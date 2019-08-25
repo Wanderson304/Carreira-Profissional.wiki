@@ -24,11 +24,6 @@ MTA
 MCP
 - Prova - 70-764 - Administração de uma infraestrutura de banco de dados SQL 
 
-**MySQL** 
-
-OCA 
-- Em observação.
-
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
 **SISTEMAS OPERACIONAIS**
