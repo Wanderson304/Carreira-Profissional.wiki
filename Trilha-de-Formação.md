@@ -15,7 +15,6 @@ Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <
 Para Administração de Banco de Dados
 - Domínio do ORACLE, SQL Server, MySQL e MongoDB.
 - Domínio do Oracle Cloud 
-- Domínio do Amazon RDS (Serviços de Banco de Dados Relacional em Nuvem) 
 
 Para Engenharia de Dados
 - Forte habilidades em Python (Para aplicar a Administração de Sistemas, Segurança e Engenharia de Dados)
