@@ -41,12 +41,6 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
   Exame 101-400<br>
   Exame 102-400
 
-**Amazom Web Service**
- 
-**Etapa 1**<br>
-
-1 - [AWS Certified Solutions Architect - Associate](
-https://aws.amazon.com/training/path-architecting/) <br>
 
 
 
