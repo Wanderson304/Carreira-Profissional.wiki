@@ -6,9 +6,8 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - OK <br>
 Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
-     Até aqui Domínio em Administração de ORACLE, SQL Server e MySQL. Busque se alocar.
-     Se os recursos como DBA manter seus objetivos fique por aqui e descanse rapaz,
-     você deve está cansado. Caso contrario siga o caminho e se não der certo morra tentando.
+     Até aqui Domínio em Administração de ORACLE, SQL Server e MySQL. Busque se alocar
+     como DBA Junior. 
 
 **Observações Técnicas**
   
