@@ -7,7 +7,7 @@ Pós-graduação em Engenharia de Software - UNICIV - OK <br>
 Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
      Até aqui Domínio em Administração de ORACLE, SQL Server e MySQL. Busque se alocar
-     como DBA Junior. 
+     como DBA Junior. Fortes habilidades em Segurança da Informação.
 
 **Observações Técnicas**
   
