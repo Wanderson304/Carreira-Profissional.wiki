@@ -48,7 +48,7 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 
 **Gestão**
   
-  - ITIL V3 Foundation<br>
+  - ITIL V3 Foundation - (Tirar depois da formação OCA Oracle)<br>
   - ISO 27002 Foundation
 
 
