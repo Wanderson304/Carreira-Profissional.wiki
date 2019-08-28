@@ -16,7 +16,7 @@ OCP
 - Curso - Oracle Database 12c: Administration Workshop (Treinamento Oficial obrigatório)
 - Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration
 
-=================================================================<br>
+================================================================<br>
 
 **SQL Server**
 
@@ -46,6 +46,10 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 - MCP Windows Server 2012<br>
   Prova 70-411 Administração do Windows Server 2012
 
+**Gestão**
+  
+  - ITIL V3 Foundation<br>
+  - ISO 27002 Foundation
 
 
 
