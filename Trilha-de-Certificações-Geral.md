@@ -53,7 +53,7 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
  
   **OU**  
 
-- MCP Windows Server 2016**
+- MCP Windows Server 2016
      Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
 
 
