@@ -30,10 +30,13 @@ Para Infraestrutura de Dados
 
 Realizar os cursos abaixo após ter se tornado DBA Junior.<br>
 
-- Atual <br> 
-[Pós-Graduação em Gestão Ágil de Projetos (Agile Coach)](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/) <br>
 
-- Em observação <br>
-[Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/)<br>
-[Pós-Graduação em Governança em Tecnologia da Informação](https://www.uniciv.br/)<br>
+- Atual<br>
+
+  [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/)<br>
+  [Pós-Graduação em Governança em Tecnologia da Informação](https://www.uniciv.br/)<br>
+
+- Em observação<br>  
+[Pós-Graduação em Gestão Ágil de Projetos (Agile Coach)](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/)<br>
+
 
