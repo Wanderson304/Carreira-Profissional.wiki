@@ -34,9 +34,9 @@ Realizar os cursos abaixo após ter se tornado DBA Junior.<br>
 - Atual<br>
 
   [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/)<br>
-  [Pós-Graduação em Governança em Tecnologia da Informação](https://www.uniciv.br/)<br>
+  [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/)<br>
 
 - Em observação<br>  
-[Pós-Graduação em Gestão Ágil de Projetos (Agile Coach)](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/)<br>
+  [Pós-Graduação em Gestão Ágil de Projetos (Agile Coach)](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/)<br>
 
 
