@@ -28,7 +28,7 @@ Para Infraestrutura de Dados
 
 **Cursos em Observação.**<br>
 
-Realizar os cursos abaixo após ter se tornado DBA Junior.<br>
+Realizar os cursos abaixo após ter se tornado DBA.<br>
 
 
 - Atual<br>
