@@ -3,8 +3,8 @@
 
 Administração de Dados
 
+- Analista de Banco de dados JR<br>
 - Administrador de Banco de Dados ORACLE JR (MySQL, SQL Server, MongoDB)<br>
-- Analista de Teste de Software Jr <br>
 - Funcionário Federal (Concurso Público) <br>
 
  
