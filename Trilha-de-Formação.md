@@ -22,8 +22,8 @@ Para Engenharia de Dados
 
 Para Infraestrutura de Dados
 - Domínio da Nuvem Amazon. Foco em Administração de Banco de Dados e Segurança.
-- Habilidade com Linux CentOS e Oracle Linux 7 para administrar Bancos de Dados.
-- Habilidade Shell Script Administração de Banco de Dados e Segurança.
+- Habilidade com Linux CentOS, Oracle Linux 7 e Windows Server para administrar Bancos de Dados.
+- Habilidade com Shell Script para administração de Sistemas e Administração de Banco de Dados.
 
 **Observações Gerais**
 - Mantenha o foco na trilha Administração de Sistemas, Engenharia de Dados e Segurança.
@@ -39,7 +39,6 @@ Realizar os cursos abaixo após ter se tornado DBA.<br>
 
 - Em analise<br>
  [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
-
 
 - Atrelar a formação pública <br>
   [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
