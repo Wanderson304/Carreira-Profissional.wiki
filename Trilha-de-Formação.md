@@ -21,9 +21,9 @@ Para Engenharia de Dados
 - Domínio em SQL e PL/SLQ (Para consultas em diversos bancos e armazéns de Dados)
 
 Para Infraestrutura de Dados
-- Domínio da Nuvem Amazon. Foco em Administração de Banco de Dados e Segurança.
-- Habilidade com Linux CentOS, Oracle Linux 7 e Windows Server para administrar Bancos de Dados.
-- Habilidade com Shell Script para administração de Sistemas e Administração de Banco de Dados.
+- Domínio com Nuvem Amazon. Foco em Administração de Banco de Dados e Segurança.
+- Domínio com Linux CentOS, Oracle Linux 7 e Windows Server para administrar Bancos de Dados.
+- Domínio com Shell Script para administração de Sistemas e Administração de Banco de Dados.
 
 **Observações Gerais**
 - Mantenha o foco na trilha Administração de Sistemas, Engenharia de Dados e Segurança.
