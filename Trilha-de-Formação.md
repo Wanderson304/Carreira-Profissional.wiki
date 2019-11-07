@@ -17,20 +17,20 @@ Para Administração de Banco de Dados
 - Domínio do Oracle Cloud 
 
 Para Engenharia de Dados
-- Forte habilidades em Python (Para aplicar a Administração de Sistemas, Segurança e Engenharia de Dados)
+- Forte habilidades em Python (Para aplicar a Administração de Sistemas, Engenharia de Dados e Segurança)
 - Domínio em SQL e PL/SLQ (Para consultas em diversos bancos e armazéns de Dados)
 
 Para Infraestrutura de Dados
 - Domínio da Nuvem Amazon. Foco em Administração de Banco de Dados e Segurança.
 - Habilidade com Linux CentOS e Oracle Linux 7 para administrar Bancos de Dados.
+- Habilidade Shell Script Administração de Banco de Dados e Segurança.
 
 **Observações Gerais**
-- Mantenha o foco na trilha Administração, Segurança e Engenharia e Dados.
+- Mantenha o foco na trilha Administração de Sistemas, Engenharia de Dados e Segurança.
 
 **Cursos em Observação.**<br>
 
 Realizar os cursos abaixo após ter se tornado DBA.<br>
-
 
 - Atual<br>
   [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/)<br>
