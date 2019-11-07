@@ -3,8 +3,8 @@
 **Cursos Superiores**<br>
 
 Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - OK <br>
-Pós-graduação em Engenharia de Software - UNICIV - OK <br>
-Pós-Graduação em Administração de Banco de Dados - UNICIV - Em andamento. <br>
+Pós-graduação MBA em Engenharia de Software - UNICIV - OK <br>
+Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
      Até aqui Domínio em Administração de ORACLE, SQL Server e MySQL. Busque se alocar
      como DBA Junior. Fortes habilidades em Segurança da Informação. 
