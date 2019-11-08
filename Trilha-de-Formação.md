@@ -8,7 +8,7 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andament
    
      Até aqui Domínio em Administração de ORACLE, SQL Server e MySQL. Busque se alocar
      como DBA Junior. Fortes habilidades em Segurança da Informação. 
-     Ter como segunda linha de carreira a formação em Gestão Pública.
+     Analisar bem a próxima Pós ou roteiro de carreira.
 
 **Observações Técnicas**
   
