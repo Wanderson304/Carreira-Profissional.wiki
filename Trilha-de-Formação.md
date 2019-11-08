@@ -30,7 +30,7 @@ Para Infraestrutura de Dados
 
 **Cursos em Observação.**<br>
 
-Realizar os cursos abaixo após ter se tornado DBA.<br>
+Realizar os cursos abaixo após ter se tornado DBA ou vaga na área de Segurança da Informação.<br>
 
 - Atual<br>
   [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/)<br>
