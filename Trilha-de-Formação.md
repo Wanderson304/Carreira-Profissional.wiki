@@ -34,11 +34,12 @@ Realizar os cursos abaixo após ter se tornado DBA.<br>
 
 - Atual<br>
   [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/)<br>
- [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/)<br>
+ [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+ 
  
 
 - Em analise<br>
- [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+[Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/)<br>
 
 - Atrelar a formação pública <br>
   [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
