@@ -37,7 +37,7 @@ Realizar os cursos abaixo após ter se tornado DBA ou vaga na área de Seguranç
  [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
 - Previsto<br>
-    [Pós-Graduação MBA em Gestão Ágil de Projetos (Agile Coach)](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/) <br>
+[Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-gestao-agil-de-projetos/) <br>
  
 - Atrelar a formação Gestão Pública <br>
   [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
