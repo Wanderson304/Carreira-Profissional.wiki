@@ -44,7 +44,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
   [Pós-Graduação MBA em Engenharia de Dados](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
  
 - Em Observação<br>
-  [MBA em Big Data  e inteligência  na gestão de dados](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br/>
+  [MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br/>
  
 - Atrelar a formação Gestão Pública <br>
   [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
