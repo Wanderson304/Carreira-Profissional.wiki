@@ -40,7 +40,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
   [Pós-Graduação MBA em Engenharia de Dados](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
  
 - Em Observação<br>
-  [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
+  [MBA em Big Data  e inteligência  na gestão de dados](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) 
+<br>
 
 <br>
   <br>
