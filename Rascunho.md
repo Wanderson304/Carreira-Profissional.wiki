@@ -13,6 +13,5 @@ https://docs.microsoft.com/pt-br/sql/t-sql/functions/dateadd-transact-sql?view=s
 
 VAGAS
 
-https://www.google.com.br/search?q=vaga+DBA+ORACLE+&ibp=htl;jobs#fpstate=tldetail&htichips=date_posted:week&htidocid=Bo7hNdCMz8VQrD1OAAAAAA%3D%3D&htischips=date_posted;week&htivrt=jobs
 
 
