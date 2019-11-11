@@ -32,11 +32,13 @@ Para Infraestrutura de Dados
 
 Realizar os cursos abaixo após ter se tornado DBA ou vaga na área de Segurança da Informação.<br>
 
-- Atual<br>
+- Carreira DBA - **Atual**<br>
   [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/)<br>
  [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
-- Previsto<br>
+- Carreira BI, Engenharia de Dados <br>
+ 
+- Em Observação<br>
 [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
  
 - Atrelar a formação Gestão Pública <br>
