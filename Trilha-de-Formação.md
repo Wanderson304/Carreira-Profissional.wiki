@@ -37,9 +37,14 @@ Realizar os cursos abaixo após ter se tornado DBA ou vaga na área de Seguranç
  [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
 - Carreira BI, Engenharia de Dados <br>
+  [Pós-Graduação MBA em Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
  
 - Em Observação<br>
-[Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
+  [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
+
+<br>
+  <br>
+    <br>
 
 ========================================================
  
