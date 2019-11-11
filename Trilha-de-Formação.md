@@ -40,6 +40,8 @@ Realizar os cursos abaixo após ter se tornado DBA ou vaga na área de Seguranç
  
 - Em Observação<br>
 [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
+
+=================================================================================
  
 - Atrelar a formação Gestão Pública <br>
   [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
