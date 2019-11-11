@@ -1,9 +1,8 @@
 
 **Areas de atuação**
 
-- Administração de Dados
-- Segurança da informação
-- Administração Pública 
+- Gestão de Dados
+- Gestão de Segurança da informação
 
 **Jobs de interesse**
 
