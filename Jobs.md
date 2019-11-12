@@ -3,6 +3,7 @@
 
 - Gestão de Dados
 - Gestão de Segurança da informação
+- Farmácia (Plano B)
 
 **Jobs de interesse**
 
