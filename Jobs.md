@@ -2,7 +2,7 @@
 **Areas de atuação**
 
 - Gestão de Dados
-- Gestão de Segurança da informação
+- Gestão de Segurança da informação (Banco de Dados)
 - Farmácia (Plano B)
 
 **Jobs de interesse**
