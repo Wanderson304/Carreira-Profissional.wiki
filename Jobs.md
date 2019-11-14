@@ -15,8 +15,8 @@
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
-- Gerente de TI
 - Coordenador de Segurança da informação
+- Coordenador de TI
 
 
 
