@@ -1,7 +1,7 @@
 
 **Areas de atuação**
 
-- Gestão de Dados
+- Gestão de Dados 
 - Gestão de Segurança da informação **(Banco de Dados e corporativa)**
 - Farmácia **(hobby)**
 
@@ -10,7 +10,7 @@
 **Jobs Técnicos**
 
 - Administrador de Banco de Dados ORACLE Junior (MySQL, SQL Server, MongoDB)<br>
-- Analista de Sistemas Junior
+- Analista de Segurança da Informação <br>
 - Funcionário Federal (Concurso Público) <br>
 
 **Jobs gerenciais**
