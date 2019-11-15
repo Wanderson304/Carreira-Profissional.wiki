@@ -48,13 +48,10 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 - MTA Windows Server<br>
   Prova 98-365 Windows Server Administration Fundamentals
 
-- MCP Windows Server 2012<br>
-  Prova 70-411 Administração do Windows Server 2012
+- MCP Windows Server 2016<br>
+  Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
  
-  **OU**  
-
-- MCP Windows Server 2016
-     Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
+  
 
 
 
