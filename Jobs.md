@@ -2,8 +2,8 @@
 **Areas de atuação**
 
 - Gestão de Dados
-- Gestão de Segurança da informação **(Banco de Dados)**
-- Farmácia **(Plano B)**
+- Gestão de Segurança da informação **(Banco de Dados e corporativa)**
+- Farmácia **(hobby)**
 
 **Jobs de interesse**
 
@@ -16,7 +16,7 @@
 
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
-- Coordenador de TI
+
 
 
 
