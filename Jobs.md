@@ -9,7 +9,8 @@
 
 **Jobs Técnicos**
 
-- Administrador de Banco de Dados ORACLE JR (MySQL, SQL Server, MongoDB)<br>
+- Administrador de Banco de Dados ORACLE Junior (MySQL, SQL Server, MongoDB)<br>
+- Analista de Sistemas Junior
 - Funcionário Federal (Concurso Público) <br>
 
 **Jobs gerenciais**
