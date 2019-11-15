@@ -3,7 +3,6 @@
 
 - Gestão de Dados 
 - Gestão de Segurança da informação **(Banco de Dados e corporativa)**
-- Farmácia **(hobby)**
 
 **Jobs de interesse**
 
