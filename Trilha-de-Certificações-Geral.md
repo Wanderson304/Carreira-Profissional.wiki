@@ -15,10 +15,8 @@ OCA SQL
 **Gestão**
   
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
-  - ITIL V3 Foundation - (Tirar depois da formação OCA Oracle) <br>
-  - OSA - Operational Support And Analysis <br>
+  - ITIL V3 Foundation ou ITIL V4 Foundation <br>
  
-
 ================================================================<br>
 
 OCP
