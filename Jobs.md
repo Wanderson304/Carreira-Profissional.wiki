@@ -10,7 +10,7 @@
 
 - Administrador de Banco de Dados ORACLE Junior (MySQL, SQL Server, MongoDB)<br>
 - Analista de Segurança da Informação <br>
-- Funcionário Federal (Concurso Público) <br>
+- Funcionário Federal (Area de TI) <br>
 
 **Jobs gerenciais**
 
