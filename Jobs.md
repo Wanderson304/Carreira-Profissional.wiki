@@ -2,7 +2,7 @@
 **Areas de atuação**
 
 - Gestão de Dados 
-- Gestão de Segurança da informação **(Banco de Dados e Corporação)**
+- Gestão de Segurança da informação **(Banco de Dados e Corporava)**
 
 **Jobs de interesse**
 
