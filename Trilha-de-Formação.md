@@ -1,4 +1,4 @@
-**Cursos necessário para adquirir conhecimento em Administração e Engenharia de Dados.**
+**Cursos necessário para adquirir conhecimento em Administração e Segurança de Dados.**
 
 **Cursos Superiores**<br>
 
@@ -17,7 +17,7 @@ Para Administração de Banco de Dados
 - Domínio do Oracle Cloud 
 
 Para Engenharia de Dados
-- Forte habilidades em Python (Para aplicar a Administração de Sistemas, Engenharia de Dados e Segurança de Dados)
+- Forte habilidades em Python (Para aplicar a Administração de Sistemas e Segurança de Dados)
 - Domínio em SQL e PL/SLQ (Para consultas em diversos bancos e armazéns de Dados)
 
 Para Infraestrutura de Dados
@@ -26,7 +26,7 @@ Para Infraestrutura de Dados
 - Domínio com Shell Script para administração de Sistemas e Administração de Banco de Dados.
 
 **Observações Gerais**
-- Mantenha o foco na trilha Administração de Banco de Dados, Engenharia de Dados e Segurança de Dados.
+- Mantenha o foco na trilha Administração de Banco de Dados e Segurança de Dados.
 
 **Cursos em Observação.**<br>
 
