@@ -16,6 +16,7 @@
 
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
+- Gerente de TI Junior 
 
 
 
