@@ -33,7 +33,7 @@ Para Infraestrutura de Dados
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - Carreira DBA - **Atual**<br>
-  [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - **Foco em Banco Oracle** <br>
+  [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - <br>
  [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
 - Em Observação<br>
