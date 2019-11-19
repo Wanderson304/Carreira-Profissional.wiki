@@ -13,7 +13,6 @@ OCA SQL
 - Prova - 1Z0-071 – Banco de Dados Oracle SQL 
 
 **Gestão**
-  - LPI Linux Essentials - Exame 010-150
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
  
@@ -36,6 +35,9 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 **SISTEMAS OPERACIONAIS**
 
 **Linux**
+
+- LPI Linux Essentials
+  Exame 010-150
 
 - LPIC-1 Administrador de Sistema <br>
   Exame 101-400<br>
