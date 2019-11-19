@@ -9,7 +9,7 @@
 **Jobs Técnicos**
 
 - Administrador de Banco de Dados ORACLE Junior (SQL Server, MySQL) - **Foco**<br>
-- Analista de Segurança da Informação <br>
+- Analista de Segurança da Informação Junior <br>
 - Funcionário Federal (Área de TI) <br>
 
 **Jobs gerenciais**
