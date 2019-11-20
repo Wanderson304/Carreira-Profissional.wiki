@@ -10,6 +10,7 @@
 
 - Administrador de Banco de Dados ORACLE Junior (SQL Server, MySQL) - **Foco**<br>
 - Analista de Segurança da Informação Junior <br>
+- Analista de Governança de TI Junior <br>
 - Funcionário Federal (Área de TI) <br>
 
 **Jobs gerenciais**
