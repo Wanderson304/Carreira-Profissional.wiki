@@ -17,7 +17,7 @@
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
 
-[Plano B Farmácia](https://github.com/Wanderson304/Farmacia/wiki) <br>
+Plano B [Farmácia](https://github.com/Wanderson304/Farmacia/wiki) <br>
 
 
 
