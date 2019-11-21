@@ -13,7 +13,7 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andament
 **Observações Técnicas**
   
 Para Administração de Banco de Dados
-- Domínio do ORACLE, SQL Server, MySQL e MongoDB.
+- Domínio do ORACLE e SQL Server.
 - Domínio do Oracle Cloud 
 
 Para Engenharia de Dados
