@@ -8,15 +8,16 @@
 
 **Jobs Técnicos**
 
-- Administrador de Banco de Dados ORACLE Junior (SQL Server, MySQL) - **Foco**<br>
+- Administrador de Banco de Dados ORACLE Junior (SQL Server e MySQL) - **Foco**<br>
 - Analista de Segurança da Informação Junior <br>
-- Analista de Governança de TI Junior <br>
 - Funcionário Federal (Área de TI) <br>
 
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
+
+[Plano B Farmácia](https://github.com/Wanderson304/Farmacia/wiki) <br>
 
 
 
