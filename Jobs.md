@@ -10,12 +10,13 @@
 
 - Administrador de Banco de Dados ORACLE Junior (SQL Server e MySQL) - **Foco**<br>
 - Analista de Segurança da Informação Junior <br>
-- Funcionário Federal (Área de TI) <br>
+- Desenvolvedor PL/SQL Junior
 
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
+- Funcionário Federal (Área de TI) 
 
 Plano B [Farmácia](https://github.com/Wanderson304/Farmacia/wiki) <br>
 
