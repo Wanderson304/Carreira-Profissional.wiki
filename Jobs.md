@@ -16,6 +16,7 @@
 
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da informação
+- Coordenador de Cyber security
 - Funcionário Federal (Área de TI) 
 
 Plano B [Farmácia](https://github.com/Wanderson304/Farmacia/wiki) <br>
