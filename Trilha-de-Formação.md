@@ -28,19 +28,20 @@ Para Infraestrutura de Dados
 **Observações Gerais**
 - Mantenha o foco na trilha Administração de Banco de Dados e Segurança de Dados.
 
-**Cursos em Observação.**<br>
+**Cursos em Observação.** <br>
 
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
-- Carreira DBA - **Atual**<br>
-  [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - <br>
- [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+- Carreira DBA - **Atual** <br>
+  [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
+  [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br> 
 
-- Em Observação<br>
-  [MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br/>
+
+- Em Observação <br>
+[Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+[MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br/>
 
 ========================================================
-
 
  
 - Atrelar a formação Gestão Pública <br>
