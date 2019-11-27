@@ -17,16 +17,16 @@ Para Administração de Banco de Dados
 - Domínio do Oracle Cloud 
 
 Para Engenharia de Dados
-- Forte habilidades em Python (Para aplicar a Administração de Sistemas e Segurança de Dados)
+- Forte habilidades em Python (Para aplicar a **Administração de Sistemas** e **Segurança de Dados**)
 - Domínio em SQL e PL/SLQ (Para consultas em diversos bancos e armazéns de Dados)
 
 Para Infraestrutura de Dados
-- Domínio com Nuvem Amazon. Foco em Administração de Banco de Dados e Segurança.
+- Domínio com Nuvem Amazon. Foco em **Administração de Banco de Dados** e **Segurança**.
 - Domínio com Linux CentOS, Oracle Linux 7 e Windows Server para administrar Bancos de Dados.
-- Domínio com Shell Script para administração de Sistemas e Administração de Banco de Dados.
+- Domínio com Shell Script para **Administração de Sistemas** e **Administração de Banco de Dados**.
 
 **Observações Gerais**
-- Mantenha o foco na trilha Administração de Banco de Dados e Segurança de Dados.
+- Mantenha o foco na trilha **Administração de Banco de Dados** e **Segurança de Dad**os.
 
 **Cursos em Observação.** <br>
 
