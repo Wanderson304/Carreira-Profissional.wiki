@@ -6,9 +6,9 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
-     Até aqui Domínio em Administração de Banco de Dados ORACLE, SQL Server e MySQL. Busque se alocar
-     como DBA Junior. Domínio em PL/SQL, Shell Script, Linux e Segurança da Informação. 
-     Analisar bem a próxima Pós ou roteiro de carreira.
+     Até aqui Domínio em Administração de Banco de Dados ORACLE, SQL Server e MySQL.
+     Busque se alocar como DBA Junior. Domínio em PL/SQL, Shell Script, 
+     Linux e Segurança da Informação. Analisar bem a próxima Pós ou roteiro de carreira.
 
 **Observações Técnicas**
   
