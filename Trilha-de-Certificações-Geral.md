@@ -36,7 +36,7 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 
 **Linux**
 
-- LPI Linux Essentials
+- LPI Linux Essentials <br>
   Exame 010-150
 
 - LPIC-1 Administrador de Sistema <br>
