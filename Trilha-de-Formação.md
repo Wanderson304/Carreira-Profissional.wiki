@@ -26,7 +26,7 @@ Para Infraestrutura de Dados
 - Domínio com Shell Script para **Administração de Sistemas** e **Administração de Banco de Dados**.
 
 **Observações Gerais**
-- Mantenha o foco na trilha **Administração de Banco de Dados** e **Segurança da Informação.**
+- Mantenha o foco na trilha **Administração de Banco de Dados** e **Segurança de Dados**
 
 **Cursos em Observação.** <br>
 
