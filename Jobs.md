@@ -1,8 +1,8 @@
 
 **Areas de atuação**
 
-- Administração de Dados 
-- Gestão de Segurança da informação **(Banco de Dados e Corporativa)**
+- Administração de Dados <br>
+- Gestão de Dados <br>
 
 **Jobs de interesse**
 
@@ -10,12 +10,13 @@
 
 - Administrador de Banco de Dados ORACLE Junior (SQL Server e MySQL) - **Foco** <br>
 - Analista de Banco de Dados Oracle Junior <br>
+- Analista de Dados Junior <br>
 - Analista de Sistemas PL/SQL Junior <br>
 
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
-- Coordenador de Segurança da informação
+- Coordenador de BI 
 - Funcionário Federal (Área de TI) 
 
 
