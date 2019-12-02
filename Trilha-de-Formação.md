@@ -37,8 +37,14 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
   
   
 - Em Observação <br>
-   [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br> 
+
+  Administração de Dados <br>
     [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
+    [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+
+  Engenharia de Dados <br>
+  [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-mba-em-big-data-e-inteligencia-na-gestao-de-dados/) <br>
+  []() <br>
    
   
 
