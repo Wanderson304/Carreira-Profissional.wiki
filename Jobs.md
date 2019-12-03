@@ -13,6 +13,8 @@
 - Analista de Sistemas PL/SQL Junior <br>
 - Analista de Sistemas Oracle Junior <br>
 - Analista de Dados Oracle Junior <br>
+- Analista de Dados Junior <br>
+- Analista SQL Junior<br>
 
 **Jobs gerenciais**
 
