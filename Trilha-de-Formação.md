@@ -41,7 +41,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     Administração e segurança de Dados<br>
     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
-      [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
      [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
    
    
