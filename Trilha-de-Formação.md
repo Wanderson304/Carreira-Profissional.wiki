@@ -33,7 +33,7 @@ Para Infraestrutura de Dados
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Carreira DBA** - **Atual** <br>
-     [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-mba-em-big-data-e-inteligencia-na-gestao-de-dados/) <br>
+     ???????????
   
 - **Em Observação** <br>
 
@@ -44,6 +44,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    
    
     Engenharia de Dados<br>
+    [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-mba-em-big-data-e-inteligencia-na-gestao-de-dados/) <br>
    
 
    
@@ -52,7 +53,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 ========================================================
  
 - Atrelar a formação Gestão Pública <br>
-  [Gestão Pública ](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
+  [Gestão Pública](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
 
 
 
