@@ -32,6 +32,8 @@
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
+================================================================<br>
+
 **SISTEMAS OPERACIONAIS**
 
 **Linux**
