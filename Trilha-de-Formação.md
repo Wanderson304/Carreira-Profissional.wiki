@@ -33,8 +33,9 @@ Para Infraestrutura de Dados
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira DBA** - **Atual** <br>
+     [Pós-Graduação MBA em Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
     [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-mba-em-big-data-e-inteligencia-na-gestao-de-dados/) <br>
-    [Pós-Graduação MBA em Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
+   
   
 - **Cursos em Observação** <br>
     
