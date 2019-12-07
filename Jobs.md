@@ -12,6 +12,7 @@
 - Analista de Banco de Dados Oracle Junior <br>
 - Analista de Banco de Dados Junior <br>
 - Analista de Sistemas PL/SQL Junior <br>
+- Desenvolvedor PL / SQL - JR <br>
 
 
 
