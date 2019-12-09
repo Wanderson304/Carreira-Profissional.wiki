@@ -33,7 +33,6 @@ Para Infraestrutura de Dados
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira DBA** - **Atual** <br>
-    ???????????????????
    
   
 - **Cursos em Observação** <br>
