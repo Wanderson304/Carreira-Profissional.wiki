@@ -44,9 +44,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
    
     Engenharia de Dados<br>
-    [Pós-Graduação MBA em Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
-    
-   
+    ??????????????????????
 
    
   
