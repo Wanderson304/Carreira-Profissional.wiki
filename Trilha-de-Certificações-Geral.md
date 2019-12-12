@@ -9,9 +9,6 @@
 - Prova - 1Z0-071 – Oracle Database SQL
 - Prova - 1Z0-062 – Oracle Database 12c Administration 
 
-**OCA SQL**
-- Prova - 1Z0-071 – Banco de Dados Oracle SQL 
-
 **Gestão**
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
