@@ -55,10 +55,9 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 - EXIN® Information Security Officer  <br>
   EXIN® ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
   EXIN® Cyber & IT Security Foundation - Preparatório <br>
-  CompTIA Security - Preparatório <br>
   EXIN® ISMP – Information Managament Professional <br>
-  
-
+  CompTIA Security - Preparatório <br>
+ 
   Ao passar nos três exames da EXIN acima, você receberá um certificado adicional do EXIN com o título de ISO **[EXIN® Information Security Officer](https://www.tiexames.com.br/novosite2015/curso_aovivo_ISMP.php
 )** Totalizando 4 certificados <br>
 
