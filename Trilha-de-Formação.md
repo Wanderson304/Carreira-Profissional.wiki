@@ -42,8 +42,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     
     Administração e segurança de Dados<br>
     [Pós-Graduação MBA Executivo em Gestão de Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
+    [Pós-Graduação MBA Executivo em Novos Negócios e Transformação Digital](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
-     [Pós-Graduação MBA Executivo em Novos Negócios e Transformação Digital](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/) <br>
+     
     
 
    
