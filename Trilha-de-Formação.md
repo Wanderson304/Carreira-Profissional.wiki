@@ -40,7 +40,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
   
 - **Cursos em Observação** <br>
     
-    Administração e segurança de Dados<br>
+    Administração e Segurança de Dados<br>
     [Pós-Graduação MBA Executivo em Gestão de Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
    
