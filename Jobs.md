@@ -14,9 +14,6 @@
    <br>
 - Analista de Dados Junior <br>
 - Analista de Sistemas PL/SQL Junior <br>
-- Analista de BI Junior <br>
-
-
 
 **Jobs gerenciais**
 
