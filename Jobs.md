@@ -3,6 +3,7 @@
 
 - Administração de Dados <br>
 - Gestão de Dados <br>
+- Gestão de Segurança da Informação<br>
 
 **Jobs de interesse**
 
@@ -18,7 +19,7 @@
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
-- Coordenador de BI 
+- Coordenador de Segurança da Informação  
 - Funcionário Federal (Área de TI) 
 
 
