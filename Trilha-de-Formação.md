@@ -34,14 +34,14 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira DBA** - **Atual** <br>
      [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
-     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
-      
-    
+      [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br> 
+       [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
+        
 - **Cursos em Observação** <br>
     
     Administração e Segurança de Dados<br>
      [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
-     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br> 
+    
    
    
    
