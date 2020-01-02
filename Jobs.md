@@ -21,6 +21,7 @@
 - Coordenador de Banco de Dados
 - Coordenador de Segurança da Informação 
 - Coordenador de Suporte Técnico 
+- Coordenador de TI
 - Funcionário Federal (Área de TI) 
 
 
