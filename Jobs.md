@@ -19,7 +19,8 @@
 **Jobs gerenciais**
 
 - Coordenador de Banco de Dados
-- Coordenador de Segurança da Informação  
+- Coordenador de Segurança da Informação 
+- Coordenador de Suporte Técnico 
 - Funcionário Federal (Área de TI) 
 
 
