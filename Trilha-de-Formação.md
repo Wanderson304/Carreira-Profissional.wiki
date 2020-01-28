@@ -32,7 +32,7 @@ Para Infraestrutura de Dados
 
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
-- **Cursos carreira DBA** - **Atual** <br>
+- **Cursos carreira atual** <br>
      [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
        [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
     
