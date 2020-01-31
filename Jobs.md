@@ -14,8 +14,6 @@
 - Analista de Banco de Dados Junior <br>
 - Analista de Dados Junior <br>
 - Analista de Sistemas PL/SQL Junior <br>
-- Analista de TI Junior <br>
-
 
 **Jobs gerênciais**
 
