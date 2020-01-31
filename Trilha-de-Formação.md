@@ -34,12 +34,12 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira atual** <br>
     [Pós-Graduação MBA em m Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
-    [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-mba-em-big-data-e- 
-  inteligencia-na-gestao-de-dados/) <br>  
+    [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>  
                
 - **Cursos em Observação** <br>
     
     Administração e Segurança de Dados<br>
+
    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
    [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://www.unifacear.edu.br/pos/pos-graduacao-ead/tecnologia/mba-executivo-em-gestao-de-ti/) <br> 
     
