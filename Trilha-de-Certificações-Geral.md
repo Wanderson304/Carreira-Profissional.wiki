@@ -1,6 +1,8 @@
 **BACO DE DADOS**
 
-**ORACLE**
+ **_Focar nas certificações ORACLE_** <br>
+
+**ORACLE** 
 
 **FUNDAMENTOS**
 - Prova - 1Z0-006 - Oracle Database Foundations
