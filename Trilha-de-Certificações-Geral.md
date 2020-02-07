@@ -1,6 +1,6 @@
 **BACO DE DADOS**
 
- **_Focar nas certificações ORACLE_** <br>
+ **_Focar nas certificações SQL SERVER_** <br>
 
 **SQL Server**
 
@@ -35,6 +35,13 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 
 **SISTEMAS OPERACIONAIS**
 
+**Windows Server**
+
+- MTA Windows Server<br>
+  Prova 98-365 Windows Server Administration Fundamentals
+
+- MCP Windows Server 2016<br>
+  Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
 **Linux**
 
 - LPI Linux Essentials <br>
@@ -43,14 +50,6 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 - LPIC-1 Administrador de Sistema <br>
   Exame 101-400<br>
   Exame 102-400
-
-**Windows Server**
-
-- MTA Windows Server<br>
-  Prova 98-365 Windows Server Administration Fundamentals
-
-- MCP Windows Server 2016<br>
-  Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
  
 **Segurança**
    
