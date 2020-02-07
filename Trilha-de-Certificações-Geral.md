@@ -2,14 +2,17 @@
 
  **_Focar nas certificações ORACLE_** <br>
 
-**ORACLE** 
+**SQL Server**
 
-**FUNDAMENTOS**
-- Prova - 1Z0-006 - Oracle Database Foundations
+**MTA**
+- Prova - 98-364 - Database Fundamentals
 
-**OCA** 
-- Prova - 1Z0-071 – Oracle Database SQL
-- Prova - 1Z0-062 – Oracle Database 12c Administration 
+**MCP - SQL Server 2012/2014**
+- Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
+
+Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
+
+
 
 **Gestão**
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
@@ -23,15 +26,14 @@
 
 ================================================================<br>
 
-**SQL Server**
+**ORACLE** 
 
-**MTA**
-- Prova - 98-364 - Database Fundamentals
+**FUNDAMENTOS**
+- Prova - 1Z0-006 - Oracle Database Foundations
 
-**MCP - SQL Server 2012/2014**
-- Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
-
-Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
+**OCA** 
+- Prova - 1Z0-071 – Oracle Database SQL
+- Prova - 1Z0-062 – Oracle Database 12c Administration 
 
 ================================================================<br>
 
