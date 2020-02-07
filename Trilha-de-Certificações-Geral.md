@@ -10,7 +10,9 @@
 **MCP - SQL Server 2012/2014**
 - Prova 70-462 Administrando bancos de dados do Microsoft SQL Server 2012/2014
 
-Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
+**Obs:** _As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas._<br>
+
+================================================================<br>
 
 **Gestão**
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
