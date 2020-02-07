@@ -12,18 +12,10 @@
 
 Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas.<br>
 
-
-
 **Gestão**
   - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
  
-================================================================<br>
-
-**OCP 12c**
-- Curso - Oracle Database 12c: Administration Workshop (Treinamento Oficial obrigatório)
-- Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration<br>
-
 ================================================================<br>
 
 **ORACLE** 
@@ -34,6 +26,10 @@ Obs: As certificações acima ajudam a entrar no mercado. Após entrar siga com 
 **OCA** 
 - Prova - 1Z0-071 – Oracle Database SQL
 - Prova - 1Z0-062 – Oracle Database 12c Administration 
+
+**OCP 12c**
+- Curso - Oracle Database 12c: Administration Workshop (Treinamento Oficial obrigatório)
+- Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration<br>
 
 ================================================================<br>
 
