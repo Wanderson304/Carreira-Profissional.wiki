@@ -8,18 +8,15 @@
 
 **Jobs Técnicos**
 
-- **_Administrador de Banco de Dados ORACLE Junior_** (SQL Server e MySQL) - **Foco** <br>
-- **_Analista de Banco de Dados Oracle Junior_** <br>
+- **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
+- **_Analista de Banco de Dados SQL Server Junior_** <br>
+- **_Analista de Dados Junior_** <br>
 - **_Analista de BI Junior_** <br>
-- Analista de Banco de Dados Junior <br>
-- Analista de Dados Junior <br>
-- Analista de Sistemas PL/SQL Junior <br>
-- Analista de Suporte SQL <br>
 
-**Jobs gerênciais**
+**Jobs gerenciais**
 
 - _**Coordenador de Banco de Dados**_
-- _**Coordenador de Banco de Dados**_
+- _**Coordenador de BI**_
 - _**Funcionário Federal (Área de TI)**_ 
 
 
