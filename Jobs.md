@@ -12,6 +12,7 @@
 - **_Analista de Banco de Dados SQL Server Junior_** <br>
 - **_Analista de Dados Junior_** <br>
 - **_Analista de BI Junior_** <br>
+- **_Analista de ETL Junior_** <br>
 
 **Jobs gerenciais**
 
