@@ -44,7 +44,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
             
     Engenharia de Dados<br>
-    [Pós-Graduação MBA em Business Intelligence](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
+    [Pós-Graduação MBA em Business Intelligence**](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
     [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br> 
     
    
