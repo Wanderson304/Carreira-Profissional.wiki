@@ -14,7 +14,6 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andament
   
 Para Administração de Banco de Dados
 - Domínio do ORACLE e SQL Server.
-- Domínio do Oracle Cloud 
 
 Para Engenharia de Dados
 - Forte habilidades em Python (Para aplicar a **Administração de Sistemas** e **Gestão de Dados**)
