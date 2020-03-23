@@ -72,6 +72,7 @@
 
 - Prova 98-364 - Database Fundamentals <br>
 - Prova 98-365 - Windows Server Administration Fundamentals <br>
+- Prova 98-364 - Database Fundamentals
 
 
 
