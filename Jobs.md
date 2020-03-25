@@ -2,7 +2,6 @@
 **Areas de atuação**
 
 - **_Administração de Dados_** <br>
-- **_Gestão de Segurança da Informação_** <br>
 
 **Jobs de interesse**
 
