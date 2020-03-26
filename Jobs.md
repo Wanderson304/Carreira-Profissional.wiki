@@ -13,6 +13,9 @@
 - **_Analista de BI Junior_** <br>
 - **_Analista de ETL Junior_** <br>
 
+_**Analista de Suporte a Sistema**_ <br>
+_**Analista de Suporte ERP**_ <br>
+
 **Jobs gerenciais**
 
 - _**Coordenador de Banco de Dados**_
