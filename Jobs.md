@@ -13,8 +13,8 @@
 - **_Analista de BI Junior_** <br>
 - **_Analista de ETL Junior_** <br>
 
-_**Analista de Suporte a Sistema**_ <br>
-_**Analista de Suporte ERP**_ <br>
+- **_Analista de Suporte a Sistema_** <br>
+- **_Analista de Suporte ERP_**<br>
 
 **Jobs gerenciais**
 
