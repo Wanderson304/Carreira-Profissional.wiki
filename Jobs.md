@@ -7,7 +7,7 @@
 
 **Jobs Técnicos**
 
-- **_Analista de Suporte a Sistemas Jr. Protheus_**<br>
+- **_Analista de Suporte a Sistemas Junior Protheus_**<br>
 - **_Analista de Dados Junior_** <br>
 - **_Analista de ETL Junior_** <br>
 - **_Analista de Banco de Dados SQL Server Junior_** <br>
