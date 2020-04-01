@@ -3,8 +3,6 @@
 
 - **_Administração de Dados_** <br>
 
-**Jobs de interesse**
-
 **Jobs Técnicos**
 
 - **_Analista de Suporte a Sistemas Junior Protheus_**<br>
