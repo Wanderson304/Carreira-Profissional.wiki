@@ -6,16 +6,17 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
-     Até aqui Domínio em Administração de Banco de Dados ORACLE, SQL Server e MySQL.
-     Busque se alocar como DBA Junior ou BI. Domínio em PL/SQL e T-SQL, Shell Script, 
-     Linux e Segurança da Informação. Analisar bem a próxima Pós ou roteiro de carreira.
+     Até aqui Domínio em Administração de Banco de Dados SQL Server, ORACLE e MySQL.
+     Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte ERP Protheus.
+     Domínio em T-SQL, ADVPL e Linux. Analisar bem a próxima Pós ou roteiro de carreira.
 
 **Observações Técnicas**
   
 Para Administração de Banco de Dados
 - Domínio do ORACLE e SQL Server.
+- Domínio em Suporte a ERP Protheus
 
-Para Engenharia de Dados
+Para Dados
 - Forte habilidades em Python (Para aplicar a **Administração de Sistemas** e **Gestão de Dados**)
 - Domínio em SQL e T-SQL (Para consultas em diversos bancos e armazéns de Dados)
 
