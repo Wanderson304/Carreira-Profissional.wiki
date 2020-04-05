@@ -7,8 +7,10 @@ Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andamento. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server, ORACLE e MySQL.
-     Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte ERP Protheus.
-     Domínio em T-SQL, ADVPL e Linux. Analisar bem a próxima Pós ou roteiro de carreira.
+     Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte 
+     ERP Protheus. Domínio em T-SQL, ADVPL e Linux. 
+
+     Analisar bem a próxima Pós ou roteiro de carreira.
 
 **Observações Técnicas**
   
