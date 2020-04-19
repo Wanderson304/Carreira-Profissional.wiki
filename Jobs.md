@@ -11,6 +11,7 @@
 - **_Analista de Banco de Dados SQL Server Junior_** <br>
 
 - **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
+- **_Assistente de BI_** <br>
 - **_Analista de BI Junior_** <br>
 
 
