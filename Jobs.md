@@ -14,12 +14,15 @@
 - **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
 - **_Analista de Suporte a Sistemas Junior Protheus_**<br>
 
+- **_Desenvolvedor(a) Python Jr_** <br>
+- **_Engenheiro de Dados Junior_**
 
 **Jobs gerenciais**
 
 - _**Coordenador de Banco de Dados**_
 - _**Coordenador de BI**_
 - _**Funcionário Federal (Área de TI)**_ 
+
 
 
 
