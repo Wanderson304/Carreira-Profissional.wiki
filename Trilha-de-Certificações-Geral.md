@@ -10,7 +10,7 @@
 **MCSA - SQL Server 2012/2014**
 
 - _MCP Prova 70-461 - Consulta do Microsoft SQL Server 2012/2014_
-- _MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014_
+- MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014
 - MCP Prova 70-463 - Implementando um Data Warehouse com Microsoft SQL Server 2012/2014
 
 **Obs:** _As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas._<br>
