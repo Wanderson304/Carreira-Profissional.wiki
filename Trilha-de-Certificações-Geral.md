@@ -5,7 +5,7 @@
 **SQL Server**
 
 **MTA - Básica**
-- _Prova - 98-364 - Database Fundamentals_
+- _MTA Prova - 98-364 - Database Fundamentals_
 - _MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014_
 
 **MCSA - SQL Server 2012/2014**
