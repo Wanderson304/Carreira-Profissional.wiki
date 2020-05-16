@@ -6,13 +6,16 @@
 **Jobs Técnicos**
 
 - **_Assistente de BI_** <br>
-- **_Analista de BI Junior_** <br>
 - **_Analista de Dados Junior_** <br>
 - **_Analista de ETL Junior_** <br>
+- **_Analista de Suporte a Sistemas Junior Protheus_**<br>
+
+<br>
 
 - **_Analista de Banco de Dados SQL Server Junior_** <br>
 - **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
-- **_Analista de Suporte a Sistemas Junior Protheus_**<br>
+
+<br>
 
 - **_Desenvolvedor(a) Python Jr_** <br>
 - **_Engenheiro de Dados Junior_**
