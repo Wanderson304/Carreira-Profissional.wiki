@@ -8,7 +8,7 @@
 - **_Assistente de BI_** <br>
 - **_Analista de Dados Junior_** <br>
 - **_Analista de ETL Junior_** <br>
-- **_Analista de Suporte a Sistemas Junior Protheus_**<br>
+- **_Analista de Suporte a Sistemas Protheus_** - _Se não encontrar Jr veja as normais_<br>
 
 <br>
 
