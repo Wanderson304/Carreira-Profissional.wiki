@@ -16,6 +16,7 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andament
   
 Para Administração de Banco de Dados
 - Domínio do ORACLE e SQL Server.
+- Domínio em ETL (SSIS e PDI)
 - Domínio em Suporte a ERP Protheus
 
 Para Dados
