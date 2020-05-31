@@ -45,8 +45,9 @@
 - MTA Windows Server<br>
   Prova 98-365 Windows Server Administration Fundamentals
 
-- MCP Windows Server 2016<br>
-  Prova 70-740 Instalação, armazenamento e computação com o Windows Server 2016
+- MCP Windows Server 2012<br>
+  Administração do Windows Server 2012
+
 **Linux**
 
 - LPI Linux Essentials <br>
