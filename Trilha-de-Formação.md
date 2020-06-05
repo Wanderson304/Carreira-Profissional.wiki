@@ -36,12 +36,12 @@ Para Infraestrutura de Dados
 Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira atual** <br>
-    [Pós-Graduação MBA em Business Intelligence**](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
+    ???????????????????? <br>
                
 - **Cursos em Observação** <br>
     
     Administração e Segurança <br>
-     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br> 
+    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br> 
     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://domalberto.edu.br/cursos/gestao-em-tecnologia-da-informacao-620-horas/) <br>
 
      [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
