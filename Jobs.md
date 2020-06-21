@@ -15,7 +15,7 @@
 <br>
 
 
-**Jobs gerenciais**
+**Jobs gerênciais**
 
 - _**Coordenador de Banco de Dados**_
 - _**Coordenador de Service Desk**_
