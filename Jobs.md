@@ -1,30 +1,25 @@
 
 **Areas de atuação**
 
+- **_Administração de Windows Server_** <br>
 - **_Administração de Dados_** <br>
+- **_Gestão da TI_** <br>
 
 **Jobs Técnicos**
 
 - **_Analista de Suporte Protheus_** - _Se não encontrar Jr veja as normais_<br>
-- **_Analista de ETL Junior_**<br>
-- **_Analista de Dados Junior_**<br>
-- **_Assistente de BI_**<br>
-
-
-<br>
-
-- **_Analista de Banco de Dados SQL Server Junior_** <br>
+- **_Analista de Suporte Técnico Pleno_**<br>
 - **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
 
+
 <br>
 
-- **_Desenvolvedor(a) Python Jr_** <br>
-- **_Engenheiro de Dados Junior_**
 
 **Jobs gerenciais**
 
 - _**Coordenador de Banco de Dados**_
-- _**Coordenador de BI**_
+- _**Coordenador de Service Desk**_
+- _**Coordenador de TI**_
 - _**Funcionário Federal (Área de TI)**_ 
 
 
