@@ -44,7 +44,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br> 
     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://domalberto.edu.br/cursos/gestao-em-tecnologia-da-informacao-620-horas/) <br>
 
-     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
+    ========================================================
+
+    [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
             
     Engenharia de Dados<br>
