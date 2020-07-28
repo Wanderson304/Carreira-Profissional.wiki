@@ -4,7 +4,7 @@
 
 Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
-Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - Em andamento. <br>
+Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server, ORACLE e MySQL.
      Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte 
@@ -41,7 +41,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 - **Cursos em Observação** <br>
     
     Administração e Segurança <br>
-    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br> 
+    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - ...<br> 
     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://domalberto.edu.br/cursos/gestao-em-tecnologia-da-informacao-620-horas/) <br>
 
     ========================================================
