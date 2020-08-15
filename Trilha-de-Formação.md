@@ -8,7 +8,7 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server, ORACLE e MySQL.
      Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte 
-     ERP Protheus. Domínio em T-SQL, ADVPL e Linux. 
+     ERP Protheus. Domínio em T-SQL, ADVPL, Windows e Linux. 
 
      Analisar bem a próxima Pós ou roteiro de carreira.
 
@@ -16,6 +16,7 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
   
 Para Administração de Banco de Dados
 - Domínio do ORACLE e SQL Server.
+- Windows server 
 - Domínio em ETL (SSIS)
 - Domínio em Gestão da TI
 
