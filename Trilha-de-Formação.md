@@ -48,11 +48,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
-            
-    Engenharia de Dados<br>
-    [Pós-Graduação MBA em Business Intelligence**](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br>
-    [Pós-Graduação MBA em Big Data e Inteligência na Gestão de Dados](https://uniciv.com.br/cursos/ead-em-business-intelligence/) <br> 
-    
+
     Outros <br>
         [Pós-Graduação MBA em Datacenter: Projeto, Operação e Serviços](https://escolhaunisulvirtual.com.br/pos-graduacao-mba/cursos-do-programa-em-sistemas-para-internet/datacenter-projeto-operacoes-servicos/) <br>
   
