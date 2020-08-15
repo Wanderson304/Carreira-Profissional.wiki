@@ -44,12 +44,11 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - ...<br> 
     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://domalberto.edu.br/cursos/gestao-em-tecnologia-da-informacao-620-horas/) <br>
 
-    ========================================================
-
+    Governança e Estratégica <br>
     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
-    Outros <br>
+    Outros (Em segundo Plano)<br>
     [Pós-Graduação MBA em Datacenter: Projeto, Operação e Serviços](https://escolhaunisulvirtual.com.br/pos-graduacao-mba/cursos-do-programa-em-sistemas-para-internet/datacenter-projeto-operacoes-servicos/) <br>
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
     [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
