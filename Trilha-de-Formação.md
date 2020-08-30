@@ -6,31 +6,34 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
-     Até aqui Domínio em Administração de Banco de Dados SQL Server, ORACLE e MySQL.
-     Busque se alocar como DBA Junior ou Dados e ter formação com analista de suporte 
-     ERP Protheus. Domínio em T-SQL, ADVPL, Windows e Linux. 
+     Até aqui Domínio em Administração de Banco de Dados **SQL Server** e **Windows server**.
+     Busque se alocar como DBA Junior ou Administrador de Sistemas. Melhore suas habilidades de  **Analista de Suporte** 
+     busque habilidades em Gestão da **Segurança da Informação** e Mantenha os estudos sobre ERP Protheus. 
 
      Analisar bem a próxima Pós ou roteiro de carreira.
 
 **Observações Técnicas**
   
-Para Administração de Banco de Dados
-- Domínio do ORACLE e SQL Server.
-- Windows server 
+_**Para Administração de Banco de Dados**_
+- Domínio em SQL Server.
+- T-SQL (Para consultas em diversos bancos e armazéns de Dados)
+- Habilidades em ORACLE
 - Domínio em ETL (SSIS)
 - Domínio em Gestão da TI
 
-Para Dados
-- Forte habilidades em Python (Para aplicar a **Administração de Sistemas** e **Gestão de Dados**)
-- Domínio em SQL e T-SQL (Para consultas em diversos bancos e armazéns de Dados)
+_**Para Administração de Sistemas**_
+- Domínio de Windows server 
+- Habilidades em Linux
+- **PowerShell**(Para aplicar a **Administração de Sistemas** e **Automação**)
 
-Para Infraestrutura de Dados
-- Domínio com Nuvem Amazon. Foco em **Administração de Banco de Dados** e **Engenharia de Dados**.
-- Domínio com Linux CentOS, Oracle Linux 7 e Windows Server para administrar Bancos de Dados.
-- Domínio com Shell Script para **Administração de Sistemas** e **Administração de Banco de Dados**.
+
+_**Para Infraestrutura**_
+- Domínio com Nuvem Azure. Foco em Administração de Banco de Dados **Administração de Sistemas**.
+- Habilidades com Nuvem Amazon. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
+- Domínio em Windows Server, Linux ( CentOS) e Oracle Linux 7.
 
 **Observações Gerais**
-- Mantenha o foco na trilha **Admin. de Banco de Dados** e **Engenharia de Dados**
+- Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
 
 **Cursos em Observação.** <br>
 
