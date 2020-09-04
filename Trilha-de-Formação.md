@@ -26,7 +26,7 @@ _**Para Administração de Banco de Dados**_
 _**Para Administração de Sistemas**_
 - Domínio de Windows server 
 - Habilidades em Linux
-- **PowerShell**(Para aplicar a **Administração de Sistemas** e **Automação**)
+- **PowerShell** (Para aplicar a **Administração de Sistemas** e **Automação**)
 
 
 _**Para Infraestrutura**_
