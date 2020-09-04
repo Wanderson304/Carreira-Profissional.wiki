@@ -8,8 +8,8 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server e Windows server.
      Busque se alocar como DBA Junior ou Administrador de Sistemas. Melhore suas habilidades de 
-    Analista de Suporte 
-     busque habilidades em Gestão da **Segurança da Informação** e Mantenha os estudos sobre ERP Protheus. 
+     Analista de Suporte para manter a base.
+     busque habilidades em Gestão da Segurança da Informação e Mantenha os estudos sobre ERP Protheus. 
 
      Analisar bem a próxima Pós ou roteiro de carreira.
 
@@ -17,9 +17,10 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
   
 _**Para Administração de Banco de Dados**_
 - Domínio em SQL Server.
-- T-SQL (Para consultas em diversos bancos e armazéns de Dados)
-- Habilidades em ORACLE
+- T-SQL (Para manipulação e consultas de dados)
 - Domínio em ETL (SSIS)
+- Habilidades em ORACLE
+- Domínio em Segurança da TI
 - Domínio em Gestão da TI
 
 _**Para Administração de Sistemas**_
