@@ -3,11 +3,11 @@
 
 - **_Administração de Windows Server_** <br>
 - **_Administração de Dados_** <br>
+- **_Gestão da Segurança da Informação_** <br>
 - **_Gestão da TI_** <br>
 
 **Jobs Técnicos**
 
-- **_Analista de Suporte Protheus_** - _Se não encontrar Jr veja as normais_<br>
 - **_Analista de Suporte Técnico Pleno_**<br>
 - **_Administrador de Banco de Dados SQL Server Junior_** (ORACLE e MySQL) - **Foco** <br>
 
