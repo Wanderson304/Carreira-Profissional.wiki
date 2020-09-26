@@ -56,6 +56,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     Outros (Em segundo Plano)<br>
     [Pós-Graduação MBA em Datacenter: Projeto, Operação e Serviços](https://escolhaunisulvirtual.com.br/pos-graduacao-mba/cursos-do-programa-em-sistemas-para-internet/datacenter-projeto-operacoes-servicos/) <br>
+    [Pós-Graduação MBA Online em Projetos de Cloud Computing](https://descomplica.com.br/pos-graduacao/tecnologia/mba-online-em-projetos-cloud-computing/?utm_source=ads_google&utm_medium=cpc&utm_campaign=marktech-psq-nonbrand-posgrad-tecnologia&utm_term=destino-curso-tecnologia-cloud-computing&utm_content=destino-curso-tecnologia-cloud-computing&gclid=Cj0KCQjwqrb7BRDlARIsACwGad56AoGiUv80p5ZKEWY4ocdZ5GrCHrO3shTAtHqA3akIL1pG3PcS7hoaAjsUEALw_wcB) <br>
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
     [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
     
