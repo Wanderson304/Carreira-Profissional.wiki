@@ -43,8 +43,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira atual** <br>
 
-   Pós-Graduação MBA em Gestão da Segurança da Informação
-   Pós-Graduação MBA em Gestão da Tecnologia da Informação
+   - Pós-Graduação MBA em Gestão da Segurança da Informação <br>
+   - Pós-Graduação MBA em Gestão da Tecnologia da Informação <br>
                
 - **Cursos em Observação** <br>
     
