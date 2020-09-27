@@ -51,7 +51,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     Segurança <br>
 
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
-    [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
   
     Infraestrutura<br>
     
