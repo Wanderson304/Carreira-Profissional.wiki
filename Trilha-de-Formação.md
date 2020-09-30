@@ -7,9 +7,9 @@ Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server e Windows server.
-     Busque se alocar como DBA Junior ou Administrador de Sistemas. Melhore suas habilidades de 
-     Analista de Suporte para manter a base.
-     busque habilidades em Gestão da Segurança da Informação e Mantenha os estudos sobre ERP Protheus. 
+     Busque se alocar como Administrador de Sistemas. Melhore suas habilidades de 
+     Analista de Suporte para manter a base. busque habilidades em Gestão da Segurança da Informação e 
+     Mantenha os estudos sobre ERP Protheus. Foco na plataforma Microsoft.
 
      Analisar bem a próxima Pós ou roteiro de carreira.
 
