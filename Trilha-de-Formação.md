@@ -46,7 +46,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - Pós-Graduação MBA em Gestão da Segurança da Informação <br>
    - Pós-Graduação MBA em Redes de Computadores e Segurança
    - Pós-Graduação MBA em Ethical Hacking e CyberSecurity <br>
-   - Pós-Graduação MBA em Governança em Tecnologia da Informação
                
 - **Cursos em Observação** <br>
     
