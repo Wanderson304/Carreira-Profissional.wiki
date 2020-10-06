@@ -57,7 +57,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) <br>
     [Pós-Graduação Segurança e Defesa Cibernética](https://www.uninter.com/pos-graduacao-ead/seguranca-e-defesa-cibernetica/) <br>
     [Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio](https://www.daryus.com.br/pos-graduacao/mba-gestao-de-riscos-e-continuidade-de-negocios) <br>
-     
+     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+
     Infraestrutura<br>
     
     [Pós-Graduação em Arquitetura e Gestão de Infraestrutura em TI](https://www.unibf.com.br/curso/pos-graduacao/comunicacao-tecnologia/tecnologia/ead/arquitetura-e-gestao-de-infraestrutura-em-ti) <br>
@@ -68,7 +69,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
      
     [Pós-Graduação MBA em Gestão da Tecnologia da Informação](https://domalberto.edu.br/cursos/gestao-em-tecnologia-da-informacao-620-horas/) <br>
     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
-    [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
 
     [Pós-Graduação em Direito da Proteção e Uso de Dados](https://www.pucminas.br/PucVirtual/Pos-Graduacao/Paginas/direito-da-protecao-e-uso-de-dados.aspx?moda=1&polo=1&area=1&curso=3006&situ=1) <br>
 ========================================================
