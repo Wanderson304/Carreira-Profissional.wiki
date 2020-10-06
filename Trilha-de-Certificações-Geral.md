@@ -73,7 +73,6 @@
 
 **URGÊNCIA**
 
-- MTA Prova - 98-364 - Database Fundamentals <br>
 - MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
 - MCP Prova - 70-411 - Administração do Windows Server 2012 <br>
 
