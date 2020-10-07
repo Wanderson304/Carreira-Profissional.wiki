@@ -26,7 +26,7 @@
 - _**Funcionário Federal (Área de TI)**_ 
 
 
-Em busca de uma oportunidade em Dados: Assistente de BI, Analista de BI Junior ou Analista de Dados Junior
+Em busca de uma oportunidade em SysAdmin Segurança.
 
 
 
