@@ -4,7 +4,7 @@
 - **_Administração de Windows Server_** <br>
 - **_Administração de Linux (CentOS e Red Hat)_** <br>
 - **_Administração de Dados_** <br>
-- **_Gestão da Segurança da Informação_** <br>
+- **_Segurança da Informação_** <br>
 - **_Gestão da TI_** <br>
 
 **Jobs Técnicos**
@@ -12,6 +12,7 @@
 - **_Analista de Suporte Técnico Pleno_**<br>
 - **_SysAdmin Windows Server_**<br>
 - **_Administrador de Banco de Dados SQL Server Junior_** (SQL Server) - **Foco** <br>
+- **_Analista Segurança da Informação Junior_**
 
 
 <br>
