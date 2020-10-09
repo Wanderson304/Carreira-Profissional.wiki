@@ -17,6 +17,7 @@
 
 **Gestão**
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
+  - OSA - Operational Support And Analysis <br>
  
 ================================================================<br>
 
