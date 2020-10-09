@@ -2,18 +2,20 @@
 
  **_Focar nas certificações SQL SERVER_** <br>
 
-**SQL Server**
+**Windows Server**
 
 **MTA - Básica**
-- _MTA Prova - 98-364 - Database Fundamentals_
-- _MCP Prova 70-462 - Administrando bancos de dados Microsoft SQL Server 2012/2014_
+- MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
+- MCP Prova - 70-411 - Administração do Windows Server 2012/2014 <br>
+
 
 **Obs:** _As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas._<br>
+
+[Partir para certificações em Segurança](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/2.0-Certifica%C3%A7%C3%B5es) <br>
 
 ================================================================<br>
 
 **Gestão**
-  - ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
  
 ================================================================<br>
@@ -65,11 +67,6 @@
   Ao passar nos três exames da EXIN acima, você receberá um certificado adicional do EXIN com o título de ISO **[EXIN® Information Security Officer](https://www.tiexames.com.br/novosite2015/curso_aovivo_ISMP.php
 )** Totalizando 4 certificados <br>
 
-
-**URGÊNCIA**
-
-- MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
-- MCP Prova - 70-411 - Administração do Windows Server 2012 <br>
 
 
 
