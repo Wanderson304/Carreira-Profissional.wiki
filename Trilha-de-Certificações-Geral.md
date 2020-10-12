@@ -69,7 +69,7 @@
 )** Totalizando 4 certificados <br>
 
 
-**Certificações com prioridade**
+**Certificações com prioridade e urgência**
 
 **Windows**  <br>
 - MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
