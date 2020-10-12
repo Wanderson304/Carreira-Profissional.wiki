@@ -71,11 +71,11 @@
 
 **Certificações com prioridade e urgência**
 
-**Windows**  <br>
+_**Windows**_  <br>
 - MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
 - MCP Prova - 70-411 - Administração do Windows Server 2012/2014 <br>
 
-**Segurança** <br>
+_**Segurança**_ <br>
 - EXIN® ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
 - EXIN® Cyber & IT Security Foundation <br>
 
