@@ -53,7 +53,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
 
-    **Obs:** _Avance após já estar atuando como Analista de Segurança Junior_ <br>
+    **Obs:** _Avance após já estar atuando como Analista de Segurança Junior ou nível equivalente_ <br>
 
     [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
     [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) <br>
