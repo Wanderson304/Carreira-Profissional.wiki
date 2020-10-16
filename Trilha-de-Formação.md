@@ -55,7 +55,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     **Obs:** _Avance após já estar atuando como Analista de Segurança Junior ou nível equivalente_ <br>
 
-    [Pós-Graduação MBA em Ethical Hacking e CyberSecurity](https://uniciv.com.br/cursos/ead-em-ethical-hacking-e-cybersecurity/) <br>
     [Pós-Graduação Segurança e Defesa Cibernética](https://www.uninter.com/pos-graduacao-ead/seguranca-e-defesa-cibernetica/) <br>
     [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) <br>
     [Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio](https://www.daryus.com.br/pos-graduacao/mba-gestao-de-riscos-e-continuidade-de-negocios) <br>
