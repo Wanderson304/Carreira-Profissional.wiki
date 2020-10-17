@@ -7,7 +7,7 @@ Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server e Windows server.
-     Busque se alocar como Administrador de Sistemas. Melhore suas habilidades de 
+     Busque se alocar como Administrador de Sistemas (Infra). Melhore suas habilidades de 
      Analista de Suporte para manter a base. busque habilidades em Gestão da Segurança da Informação e 
      Mantenha os estudos sobre ERP Protheus. Foco na plataforma Microsoft.
 
@@ -18,24 +18,29 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
 _**Para Administração de Banco de Dados**_
 - Domínio em SQL Server.
 - T-SQL (Para manipulação e consultas de dados)
-- Domínio em ETL (SSIS)
+- Domínio em ETL (SSIS) Para migração e engenharia de Dados
 - Habilidades em ORACLE
 - Domínio em Segurança da TI
 - Domínio em Gestão da TI
 
 _**Para Administração de Sistemas**_
 - Domínio de Windows server 
-- Habilidades em Linux
 - **PowerShell** (Para aplicar a **Administração de Sistemas** e **Automação**)
+- Habilidades com Linux ( CentOS e Red Hat) e Oracle Linux 7.
 
 
 _**Para Infraestrutura**_
-- Domínio com Nuvem Azure. Foco em Administração de Banco de Dados **Administração de Sistemas**.
+
+- Microsoft System Center
+- Domínio com Nuvem Azure. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
 - Habilidades com Nuvem Amazon. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
-- Domínio em Windows Server, Linux ( CentOS) e Oracle Linux 7.
+- Office 365 
+- Exchange Server 2013
+- Domínio em Windows Server, Linux 
 
 **Observações Gerais**
 - Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
+
 
 **Cursos em Observação.** <br>
 
