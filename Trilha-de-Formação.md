@@ -4,7 +4,7 @@
 
 Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
-Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - OK. <br>
+Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - **OK**. <br>
    
      Até aqui Domínio em Administração de Banco de Dados SQL Server e Windows server.
      Busque se alocar como Administrador de Sistemas (Infra). Melhore suas habilidades de 
