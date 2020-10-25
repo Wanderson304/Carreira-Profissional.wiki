@@ -48,8 +48,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira atual** <br>
 
-   - Pós-Graduação MBA em Gestão da Segurança da Informação <br>
-   - Pós-Graduação em Gestão e Arquitetura de Infraestrutura em TI <br>
+   - **Pós-Graduação MBA em Gestão da Segurança da Informação** <br>
+   - **Pós-Graduação MBA em Redes de Computadores e Segurança** <br>
    
 - **Cursos em Observação** <br>
     
