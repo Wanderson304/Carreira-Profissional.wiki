@@ -72,11 +72,11 @@
 **Certificações com prioridade e urgência**
 
 
-_**Windows**_  <br>
+_**Windows**_ <br>
 - MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
 - MCP Prova - 70-411 - Administração do Windows Server 2012/2014 <br>
 
-**Azure**
+_**Azure**_<br>
 1 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]()<br>
 2 - [Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
 
