@@ -32,11 +32,12 @@ _**Para Administração de Sistemas**_
 _**Para Infraestrutura**_
 
 - Microsoft System Center
-- Domínio com Nuvem Azure. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
+- Domínio em Nuvem Azure. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
 - Habilidades com Nuvem Amazon. Foco em **Administração de Banco de Dados** e **Administração de Sistemas**.
 - Office 365 
 - Exchange Server 2013
 - Domínio em Windows Server e Linux 
+- Domínio de Redes 
 
 **Observações Gerais**
 - Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
