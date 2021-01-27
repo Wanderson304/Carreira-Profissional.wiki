@@ -6,7 +6,7 @@ Graduação em Analises e Desenvolvimento de Sistemas - UNINOVE - **OK** <br>
 Pós-graduação MBA em Engenharia de Software - UNICIV - **OK** <br>
 Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - **OK**. <br>
    
-     Até aqui Domínio em Administração de Banco de Dados SQL Server e Windows server.
+     Até aqui Domínio em Administração de Banco de Dados SQL Server, Windows server, Azure e Office 365.
      Busque se alocar como Administrador de Sistemas (Infra). Melhore suas habilidades de 
      Analista de Suporte para manter a base. busque habilidades em Gestão da Segurança da Informação e 
      Mantenha os estudos sobre ERP Protheus. Foco na plataforma Microsoft.
