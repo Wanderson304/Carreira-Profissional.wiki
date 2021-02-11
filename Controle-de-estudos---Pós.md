@@ -8,7 +8,7 @@
 **Qualidade de Software - OK** <br>
 **Gestão de Projetos em TI:**
 - Unidade 1
-  - GPTI - UNI01 - Introdução - OK
+  - GPTI - UNI01 - 01 - OK
 
 
 
