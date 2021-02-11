@@ -1,12 +1,12 @@
-**Bola da Vez**
+**Controle de estudos - Pós**
 
 **Curso: Gestão da Segurança da Informação:** <br>
 
 **GSI - Módulo de Gestão** <br>
 
-Metodologias ageis - OK
-Qualidade de Software - OK
-Gestão de Projetos em TI:
+**Metodologias ageis - OK**<br>
+**Qualidade de Software - OK** <br>
+**Gestão de Projetos em TI:**
 - Unidade 1
   - GPTI - UNI01 - Introdução - OK
 
