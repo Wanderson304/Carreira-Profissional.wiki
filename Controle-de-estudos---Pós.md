@@ -1,6 +1,6 @@
 **Controle de estudos - Pós**
 
-**Curso: Gestão da Segurança da Informação:** <br>
+**Curso: [Gestão da Segurança da Informação:](https://uniciv.myedools.com/)** <br>
 
 **GSI - Módulo de Gestão** <br>
 
