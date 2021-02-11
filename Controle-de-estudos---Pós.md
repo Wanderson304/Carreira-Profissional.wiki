@@ -9,6 +9,7 @@
 **Gestão de Projetos em TI:**
 - Unidade 1
   - GPTI - UNI01 - 01 - OK
+  - GPTI - UNI01 - 02 - OK
 
 
 
