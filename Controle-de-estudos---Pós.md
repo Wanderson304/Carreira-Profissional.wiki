@@ -10,7 +10,8 @@
 - Unidade 1 - OK (_**Reprovado**_)
 - Unidade 2
   - GPTI - UN02 - 01 - OK <br>
-  - GPTI - UN02 - 02 - ...
+  - GPTI - UN02 - 02 - OK <br>
+  - GPTI - UN02 - 01 - ... 
 
  
  
