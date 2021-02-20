@@ -4,14 +4,14 @@
 
 **GSI - Módulo de Gestão** <br>
 
-**Metodologias ageis - OK**<br>
+**Metodologias ágeis - OK**<br>
 **Qualidade de Software - OK** <br>
 **Gestão de Projetos em TI:**
 - Unidade 1 - OK (_**Reprovado**_)
 - Unidade 2 - OK (_**Aprovado**_)
 - Unidade 3 - OK (_**Aprovado**_)
 - Unidade 4 
-  - GPTI - UN04 - 01 - ... <br>
+  - GPTI - UN04 - 02 - ... <br>
 
 
 
