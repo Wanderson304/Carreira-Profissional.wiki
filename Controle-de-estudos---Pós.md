@@ -9,8 +9,9 @@
 **Gestão de Projetos em TI:**
 - Unidade 1 - OK (_**Reprovado**_)
 - Unidade 2 - OK (_**Aprovado**_)
-- Unidade 3 
-  - GPTI - UN03 - 02 - ... <br>
+- Unidade 3 - OK (_**Aprovado**_)
+- Unidade 4 
+  - GPTI - UN04 - 01 - ... <br>
 
 
 
