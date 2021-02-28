@@ -6,20 +6,12 @@
 
 **Metodologias ágeis - OK**<br>
 **Qualidade de Software - OK** <br>
-
-**Gestão de Projetos em TI:**
-- Unidade 1 - OK (_**Reprovado**_)
-- Unidade 2 - OK (_**Aprovado**_)
-- Unidade 3 - OK (_**Aprovado**_)
-- Unidade 4 - OK (_**Aprovado**_)
-- Unidade 5 - OK (_**Aprovado**_)
- 
+**Gestão de Projetos em TI - OK** <br>
 **Gerenciamento de Riscos:**
-- Unidade 1 
-  - GR - UN01 - 01 - OK <br>
-  - GR - UN01 - 02 - OK <br>
-  - GR - UN01 - 03 - OK <br>
-  - GR - UN01 - 04 - OK <br>
+- Unidade 1 - **_Aprovado_**
+- Unidade 2:
+  - GR - UN02 - 01 - ... <br>
+  
 
 
 
