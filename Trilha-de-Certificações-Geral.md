@@ -69,6 +69,9 @@
 )** Totalizando 4 certificados <br>
 
 
+
+================================================================================ <br>
+
 **Certificações com prioridade e urgência**
 
 
@@ -83,6 +86,10 @@ _**Azure**_<br>
 _**Segurança**_ <br>
 - EXIN® ISO 27002 Foundation - (EXIN Information Security Foundation) <br>
 - EXIN® Cyber & IT Security Foundation <br>
+
+**Gestão**
+  - ITIL V3 Foundation ou ITIL V4 Foundation <br>
+  - OSA - Operational Support And Analysis <br>
 
 
 
