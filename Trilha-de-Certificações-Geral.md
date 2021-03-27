@@ -2,6 +2,8 @@
 
  **_Focar nas certificações SQL SERVER_** <br>
 
+[Meu portal de Certificação Microsoft](https://www.microsoft.com/en-us/learning/dashboard.aspx?s=HEADER_NAVIGATION_RETURN) <br>
+
 **Windows Server**
 
 **MTA - Básica**
