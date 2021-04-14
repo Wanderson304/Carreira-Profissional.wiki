@@ -9,7 +9,8 @@
 **Gestão de Projetos em TI - OK** <br>
 **Gerenciamento de Riscos:**
 - Unidade 1 - **_Aprovado_**
-- Unidade 2:
+- Unidade 2 - **_Aprovado_**
+- Unidade 3:
   - GR - UN03 - 03 - OK 
   
 
