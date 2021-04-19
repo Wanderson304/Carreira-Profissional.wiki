@@ -25,7 +25,7 @@ _**Para Administração de Banco de Dados**_
 
 _**Para Administração de Sistemas**_
 - Domínio de Windows server 
-- **PowerShell** (Para aplicar a **Administração de Sistemas** e **Automação**)
+- **PowerShell** e **Python** (Para aplicar a **Administração de Sistemas** e **Automação**)
 - Habilidades com Linux ( CentOS e Red Hat) e Oracle Linux 7.
 
 
