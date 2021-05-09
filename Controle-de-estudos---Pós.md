@@ -9,8 +9,8 @@
 **Gestão de Projetos em TI - OK** <br>
 **Gerenciamento de Riscos: - OK** <br>
 **Gerenciamento de Custos:**
-- Unidade 2:
-  - GC - UN02 - 04 - OK
+- Unidade 3:
+  - GC - UN03 - 01 - OK
 
   
 
