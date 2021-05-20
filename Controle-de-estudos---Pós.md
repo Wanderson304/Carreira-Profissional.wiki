@@ -10,7 +10,7 @@
 **Gerenciamento de Riscos: - OK** <br>
 **Gerenciamento de Custos:**
 - Unidade 3:
-  - GC - UN03 - 01 - OK
+  - GC - UN03 - 02 - OK
 
   
 
