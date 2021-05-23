@@ -38,6 +38,7 @@ _**Para Infraestrutura**_
 - Exchange Server 2013
 - Domínio em Windows Server e Linux 
 - Domínio de Redes 
+- _**Fortes habilidades em gerenciamento de identidade**_
 
 **Observações Gerais**
 - Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
