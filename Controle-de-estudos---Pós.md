@@ -8,9 +8,11 @@
 **Qualidade de Software - OK** <br>
 **Gestão de Projetos em TI - OK** <br>
 **Gerenciamento de Riscos: - OK** <br>
-**Gerenciamento de Custos:**
-- Unidade 3:
-  - GC - UN04 - 01 - ...
+**Gerenciamento de Custos: OK** <br>
+**Gestão de Projetos - PMBOK - Módulo I**
+- Unidade 1:
+  - [EXTRA] Aula ao vivo - A Importância do Guia PMBOK - ...
+
 
   
 
