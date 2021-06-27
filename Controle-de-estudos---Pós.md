@@ -11,7 +11,7 @@
 **Gerenciamento de Custos: OK** <br>
 **Gestão de Projetos - PMBOK - Módulo I**
 - Unidade 1:
-  - [EXTRA] Aula ao vivo - A Importância do Guia PMBOK - ...
+  - PMBOK1 - UN01 - 01 - ...
 
 
   
