@@ -10,8 +10,10 @@
 **Gerenciamento de Riscos: - OK** <br>
 **Gerenciamento de Custos: OK** <br>
 **Gestão de Projetos - PMBOK - Módulo I**
-- Unidade 1:
-  - PMBOK1 - UN01 - 06 - ...
+- Unidade 1 - OK <br>
+- Unidade 2:
+  - PMBOK1 - UN02 - 01 - ...
+
 
 
   
