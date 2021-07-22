@@ -12,7 +12,7 @@
 **Gestão de Projetos - PMBOK - Módulo I**
 - Unidade 1 - OK <br>
 - Unidade 2:
-  - PMBOK1 - UN02 - 04 - OK
+  - PMBOK1 - UN02 - 05 - OK
 
 
 
