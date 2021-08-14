@@ -11,7 +11,7 @@
 **Gerenciamento de Custos: OK** <br>
 **Gestão de Projetos - PMBOK - Módulo I** <br>
 - Unidade 3:
-  - PMBOK1 - UN03 - 01 - ...
+  - PMBOK1 - UN03 - 02 - ...
 
 
 
