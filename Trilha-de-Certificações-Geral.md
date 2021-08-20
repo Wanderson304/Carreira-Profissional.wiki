@@ -1,41 +1,9 @@
-**BACO DE DADOS**
 
- **_Focar nas certificações SQL SERVER_** <br>
-
-[Meu portal de Certificação Microsoft](https://www.microsoft.com/en-us/learning/dashboard.aspx?s=HEADER_NAVIGATION_RETURN) <br>
-
-**Windows Server**
-
-**MTA - Básica**
-- MTA Prova - 98-365 - Windows Server Administration Fundamentals <br>
-- MCP Prova - 70-411 - Administração do Windows Server 2012/2014 <br>
-
-
-**Obs:** _As certificações acima ajudam a entrar no mercado. Após entrar siga com certificações mais avançadas._<br>
-
-[Partir para certificações em Segurança](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/2.0-Certifica%C3%A7%C3%B5es) <br>
-
-================================================================<br>
 
 **Gestão**
   - ITIL V3 Foundation ou ITIL V4 Foundation <br>
   - OSA - Operational Support And Analysis <br>
  
-================================================================<br>
-
-**ORACLE** 
-
-**FUNDAMENTOS**
-- Prova - 1Z0-006 - Oracle Database Foundations
-
-**OCA** 
-- Prova - 1Z0-071 – Oracle Database SQL
-- Prova - 1Z0-062 – Oracle Database 12c Administration 
-
-**OCP 12c**
-- Curso - Oracle Database 12c: Administration Workshop (Treinamento Oficial obrigatório)
-- Prova - 1Z0-063 - Oracle Database 12c: Advanced Administration<br>
-
 ================================================================<br>
 
 **SISTEMAS OPERACIONAIS**
