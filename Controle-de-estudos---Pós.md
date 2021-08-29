@@ -13,6 +13,9 @@
 - Unidade 4:
   - PMBOK1 - UN03 - 04 - 01 - OK
 
+**Noções de Direito para Segurança da Informação**
+- NSDI-1 - ... 
+
 
 **OUtros**
 
