@@ -14,7 +14,7 @@
   - PMBOK1 - UN03 - 04 - 01 - OK
 
 **Noções de Direito para Segurança da Informação**
-- NSDI-1 - OK
+- NSDI - 8 - 24:00
 
 
 **OUtros**
