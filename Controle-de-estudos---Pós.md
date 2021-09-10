@@ -14,10 +14,10 @@
   - PMBOK1 - UN03 - 04 - 01 - OK
 
 **Noções de Direito para Segurança da Informação**
-- NSDI - 9 - 00:00
+- NSDI - 9 - OK
 
 
-**OUtros**
+**Outros**
 
 [Ajuda para prova de redes](https://www.dltec.com.br/panel/courses/88/1395) <br>
 
