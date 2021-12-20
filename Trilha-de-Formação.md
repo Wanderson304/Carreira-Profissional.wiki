@@ -57,7 +57,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     
     Segurança <br>
    
-    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) <br>
+    [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - OK <br>
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
 
     **Obs:** _Avance após já estar atuando como Analista de Segurança Junior ou nível equivalente_ <br>
