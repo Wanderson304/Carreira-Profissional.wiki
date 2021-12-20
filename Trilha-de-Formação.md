@@ -63,9 +63,10 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     **Obs:** _Avance após já estar atuando como Analista de Segurança Junior ou nível equivalente_ <br>
 
     [Pós-Graduação em Segurança e Defesa Cibernética](https://www.uninter.com/pos-graduacao-ead/seguranca-e-defesa-cibernetica/) <br>
-    [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) <br>
-    [Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio](https://www.daryus.com.br/pos-graduacao/mba-gestao-de-riscos-e-continuidade-de-negocios) <br>
-     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+    [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
+
+    [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) - **[[Em Observação]]** <br>
+    [Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio](https://www.daryus.com.br/pos-graduacao/mba-gestao-de-riscos-e-continuidade-de-negocios) - **[[Em Observação]]** <br> <br>
 
     Infraestrutura<br>
     
