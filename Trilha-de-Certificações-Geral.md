@@ -55,8 +55,8 @@ _**Segurança**_ <br>
 - EXIN® Cyber & IT Security Foundation <br>
 
 **Gestão**
-  - ITIL V3 Foundation ou ITIL V4 Foundation <br>
-  - OSA - Operational Support And Analysis <br>
+  - ITIL V3 Foundation ou ITIL V4 Foundation [Faça o Exame AQUI]](https://www.pmgacademy.com/produto/exame-online-itil-foundation/?gclid=CjwKCAiAlrSPBhBaEiwAuLSDUCEPm-tIwPYmLw8XsEfVa1D4IrDwRQqIrNm801Nn25wI3O3e722cABoCVwcQAvD_BwE)<br>
+  - OSA - Operational Support And Analysis [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-intermediate-osa/)<br>
 
 
 
