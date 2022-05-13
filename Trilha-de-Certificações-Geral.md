@@ -50,14 +50,15 @@ _**Azure**_<br>
 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]()<br>
 - [Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
 
+**Gestão**
+  - ITIL V3 Foundation ou ITIL V4 Foundation [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-foundation/?gclid=CjwKCAiAlrSPBhBaEiwAuLSDUCEPm-tIwPYmLw8XsEfVa1D4IrDwRQqIrNm801Nn25wI3O3e722cABoCVwcQAvD_BwE)<br>
+  - OSA - Operational Support And Analysis [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-intermediate-osa/)<br>
+
 _**Segurança**_ <br>
 - EXIN® ISO 27002 Foundation - (EXIN Information Security Foundation) [Faça o Exame Aqui](https://embed.exin.totalservices.io/certifications/information-security-foundation-based-iso-iec-27001-exam?language=pt-br)<br>
 - EXIN® Cyber & IT Security Foundation [Faça o Exame Aqui](https://www.exin.com/br-pt/certificacoes/#certifications)<br>
 - EXIN® Information Security Management Professional based on ISO/IEC 27001 - [Faça o exame Aqui](https://embed.exin.totalservices.io/certifications/information-security-management-professional-based-isoiec-27001-exam?language=pt-br) <br> 
 
-**Gestão**
-  - ITIL V3 Foundation ou ITIL V4 Foundation [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-foundation/?gclid=CjwKCAiAlrSPBhBaEiwAuLSDUCEPm-tIwPYmLw8XsEfVa1D4IrDwRQqIrNm801Nn25wI3O3e722cABoCVwcQAvD_BwE)<br>
-  - OSA - Operational Support And Analysis [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-intermediate-osa/)<br>
 
 
 
