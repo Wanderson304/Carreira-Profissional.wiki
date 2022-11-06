@@ -21,6 +21,7 @@ _**Gestão**_ <br>
 
 **Linux** <br>
 - [LPI Linux Essentials](https://github.com/Wanderson304/Linux-CentOS/wiki/Certifica%C3%A7%C3%B5es) <br>
+- [LPIC-I Administrador de Sistema](https://github.com/Wanderson304/Linux-CentOS/wiki/Certifica%C3%A7%C3%B5es) <br>
 
 _**Segurança**_ <br>
 - EXIN® ISO 27002 Foundation - (EXIN Information Security Foundation) [Faça o Exame Aqui](https://embed.exin.totalservices.io/certifications/information-security-foundation-based-iso-iec-27001-exam?language=pt-br)<br>
