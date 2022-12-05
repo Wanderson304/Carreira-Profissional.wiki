@@ -16,18 +16,19 @@ Pós-Graduação MBA em Administração de Banco de Dados - UNICIV - **OK**. <br
 **Observações Técnicas**
   
 _**Para Administração de Banco de Dados**_
+
 - Domínio em SQL Server.
 - T-SQL (Para manipulação e consultas de dados)
-- Domínio em ETL (SSIS) Para migração e engenharia de Dados
-- Habilidades em ORACLE
+- Domínio em ETL (Pentaho e SSIS) Para migração e engenharia de Dados
+- Habilidades Junior em ORACLE
 - Domínio em Segurança da TI
 - Domínio em Gestão da TI
 
 _**Para Administração de Sistemas**_
-- Domínio de Windows server 
-- **PowerShell** e **Python** (Para aplicar a **Administração de Sistemas** e **Automação**)
-- Habilidades com Linux ( CentOS e Red Hat) e Oracle Linux 7.
 
+- Domínio de Windows server 
+- **PowerShell**, **Python** e **CMD**  (Para aplicar a **Administração de Sistemas** e **Automação**)
+- Habilidades com Linux ( CentOS e Red Hat) e Oracle Linux 7.
 
 _**Para Infraestrutura**_
 
@@ -39,10 +40,11 @@ _**Para Infraestrutura**_
 - Domínio em Windows Server e Linux 
 - Domínio de Redes 
 - _**Fortes habilidades em gerenciamento de identidade**_
+- _**Domínio de DevOps:**_ Ansible, Terraform, Docker e Kubernets
 
 **Observações Gerais**
-- Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
 
+- Mantenha o foco na trilha **Admin. de Banco de Dados** e **Admin. de Sistemas**
 
 **Cursos em Observação.** <br>
 
