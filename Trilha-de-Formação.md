@@ -38,7 +38,7 @@ _**Para Infraestrutura**_
 - Office 365 
 - Exchange Server 2013
 - Domínio em Windows Server e Linux 
-- Domínio de Redes 
+- Domínio de Redes Cisco e Linux 
 - _**Fortes habilidades em gerenciamento de identidade**_
 - _**Domínio de DevOps:**_ Ansible, Terraform, Docker e Kubernets
 
