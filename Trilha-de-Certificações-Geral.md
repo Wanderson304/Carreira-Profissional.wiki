@@ -15,7 +15,7 @@ _**Azure**_<br>
 - [Microsoft 365 Certified Fundamentals](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 - [Microsoft 365 Messaging Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
-**-Banco de Dados Azure_**
+**_Banco de Dados Azure_**
 
 - [Azure Data Base Fundamentals]() - **OK**<br>
 - [Azure Data Base Administrator]() <br>
