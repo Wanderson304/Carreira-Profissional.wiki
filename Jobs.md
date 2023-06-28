@@ -8,6 +8,7 @@
 
 **Jobs Técnicos**
 
+- **_Analista de Infraestrutura Cloud Azure_** <br>
 - **_Analista de Suporte Técnico Pleno_**<br>
 - **_SysAdmin Windows Server_** <br> 
 - **_Analista Segurança da Informação Junior_** <br>
