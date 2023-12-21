@@ -6,7 +6,8 @@ _**Windows Server**_<br>
 - [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
 - [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 
-**Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate_
+**Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate_ <br>
+Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/windows-server-hybrid-administrator/) <br>
 
 _**Azure**_<br>
 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
