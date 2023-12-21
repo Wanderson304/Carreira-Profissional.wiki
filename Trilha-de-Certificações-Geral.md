@@ -2,9 +2,11 @@
 
 **Certificações com prioridade e urgência**
 
-_**Windows**_<br>
-- [MTA Prova - 98-365 - Windows Server Administration Fundamentals]() <br>
-- [MCP Prova - 70-411 - Administração do Windows Server 2012/2014]() <br>
+_**Windows Server**_<br>
+- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
+- [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
+
+**Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate_
 
 _**Azure**_<br>
 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
