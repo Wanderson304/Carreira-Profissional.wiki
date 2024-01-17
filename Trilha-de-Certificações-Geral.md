@@ -7,7 +7,7 @@ _**Windows Server**_<br>
 - [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
 - [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 
-**Certificação:** [[Microsoft Certified: Windows Server Hybrid Administrator Associate]] <br>
+Completando os dois exames acima você recebe a certificação: [[ Windows Server Hybrid Administrator Associate]] <br>
 
 **Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate._ <br>
 Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/windows-server-hybrid-administrator/) <br>
