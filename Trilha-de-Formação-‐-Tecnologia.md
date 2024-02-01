@@ -56,7 +56,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
    - **_Pós-Graduação em Cloud Computing_** - ... <br>
    - **_Pós-Graduação Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
-   - **_Pós-Graduação em Arquitetura e Segurança de Cloud Computing_** <br>
    - **_Master em Information Technology em Gestão das Operações e Infraestrutura de TI_** <br>
   
 - **Cursos em Observação** <br>
