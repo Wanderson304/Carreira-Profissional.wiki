@@ -8,6 +8,8 @@
 **Jobs Técnicos**
 
 - **_Analista de Infraestrutura Cloud Azure_** <br>
+- **_Especialista Microsoft 365_** <br>
+- **_Especialista Infraestrutura Microsoft_** <br>
 - **_SysAdmin Windows Server_** <br> 
 
 <br>
