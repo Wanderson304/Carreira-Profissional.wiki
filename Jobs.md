@@ -12,8 +12,6 @@
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_SysAdmin Windows Server_** <br> 
 
-<br>
-
 
 **Jobs gerênciais**
 
@@ -21,16 +19,6 @@
 - _**Coordenador de Service Desk**_
 - _**Coordenador de TI**_
 - _**Funcionário Federal (Área de TI)**_ 
-
-
-Em busca de uma oportunidade em SysAdmin Segurança.
-
-
-
-
-
-
-
 
 
 
