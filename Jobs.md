@@ -11,7 +11,7 @@
 - **_Especialista Microsoft 365_** <br>
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_SysAdmin Windows Server_** <br> 
-
+- **_Arcteto de TI (Arquiteto de Soluções_** <br> 
 
 **Jobs gerênciais**
 
