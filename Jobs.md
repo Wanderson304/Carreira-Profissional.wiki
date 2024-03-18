@@ -3,7 +3,7 @@
 
 - **_Administração Azure_** <br>
 - **_Administração de Microsoft 365_** <br>
-- **_Gestão da TI_** <br>
+- **_Gestão de Infraestrutura da TI_** <br>
 
 **Jobs Técnicos**
 
