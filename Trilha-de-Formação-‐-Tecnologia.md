@@ -67,7 +67,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação MBA em Projetos de Cloud Computing](https://descomplica.com.br/pos-graduacao/tecnologia/mba-online-em-projetos-cloud-computing/?utm_source=ads_google&utm_medium=cpc&utm_campaign=marktech-psq-nonbrand-posgrad-tecnologia&utm_term=destino-curso-tecnologia-cloud-computing&utm_content=destino-curso-tecnologia-cloud-computing&gclid=Cj0KCQjwqrb7BRDlARIsACwGad56AoGiUv80p5ZKEWY4ocdZ5GrCHrO3shTAtHqA3akIL1pG3PcS7hoaAjsUEALw_wcB) <br>
     [Pós-Graduação em Arquitetura e Segurança de Cloud Computing](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
-[MBA em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
+[Pós-Graduação MBA em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
 
   Segurança <br>
    
