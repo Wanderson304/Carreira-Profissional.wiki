@@ -57,7 +57,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br>
-   - **_Pós-Graduação em Cloud Computing - Arquitetura de Operações e Segurança_**<br>
+   - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_**<br>
 
 - **Cursos em Observação** <br>
 
@@ -67,7 +67,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Infraestrutura de Ambientes Críticos, com Ênfase em DATA CENTER](https://www.brasilpos.com.br/cursos-pos-graduacao/mba-em-infraestrutura-de-ambientes-criticos-com-enfase-em-data-center/) <br>
 
     [Pós-Graduação MBA em Projetos de Cloud Computing](https://descomplica.com.br/pos-graduacao/tecnologia/mba-online-em-projetos-cloud-computing/?utm_source=ads_google&utm_medium=cpc&utm_campaign=marktech-psq-nonbrand-posgrad-tecnologia&utm_term=destino-curso-tecnologia-cloud-computing&utm_content=destino-curso-tecnologia-cloud-computing&gclid=Cj0KCQjwqrb7BRDlARIsACwGad56AoGiUv80p5ZKEWY4ocdZ5GrCHrO3shTAtHqA3akIL1pG3PcS7hoaAjsUEALw_wcB) <br>
-    [Pós-Graduação em Cloud Computing - Arquitetura de Operações e Segurança](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
+    [Pós-Graduação em Arquitetura de Operações e Segurança em Cloud Computing](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
 [Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
 
   Segurança <br>
