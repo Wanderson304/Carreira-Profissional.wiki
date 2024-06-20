@@ -15,6 +15,8 @@
 
 **Jobs gerênciais**
 
+- _**Coordenador de Cloud**_ - [[Foco]] <br>
+- _**Gerente de Cloud**_ - [[Foco]] <br>
 - _**Coordenador de TI**_
 - _**Coordenador de Infraestrutura de TI**_
 - _**Funcionário Federal (Área de TI)**_ 
