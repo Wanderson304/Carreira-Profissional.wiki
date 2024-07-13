@@ -1,6 +1,7 @@
 
 **Áreas de atuação**
 
+- **_Suporte ERP Protheus_** <br>
 - **_Administração Azure_** <br>
 - **_Administração de Microsoft 365_** <br>
 - **_Gestão de Infraestrutura da TI_** <br>
@@ -8,6 +9,7 @@
 
 **Jobs Técnicos**
 
+- **_Analista de Suporte Protheus_** <br>
 - **_Analista de Infraestrutura Cloud Azure_** <br>
 - **_Especialista Microsoft 365_** <br>
 - **_Administrador Office 365_** <br>
@@ -16,7 +18,7 @@
 - **_Analista de Cloud Junior_** <br>
 - **_Arquiteto de Dados Junior_** <br>
 
-**Jobs gerênciais**
+**Jobs gerenciais**
 
 - _**Coordenador de Cloud**_ - [[Foco]] <br>
 - _**Gerente de Cloud**_ - [[Foco]] <br>
