@@ -4,6 +4,7 @@
 - **_Administração Azure_** <br>
 - **_Administração de Microsoft 365_** <br>
 - **_Gestão de Infraestrutura da TI_** <br>
+- **_Arquitetura de Dados_** <br>
 
 **Jobs Técnicos**
 
@@ -12,6 +13,7 @@
 - **_Administrador Office 365_** <br>
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_Arquiteto de TI (Arquiteto de Soluções)_ Microsoft** <br> 
+- **_Arquiteto de Dados Junior_** <br>
 
 **Jobs gerênciais**
 
