@@ -13,6 +13,7 @@
 - **_Administrador Office 365_** <br>
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_Arquiteto de TI (Arquiteto de Soluções)_ Microsoft** <br> 
+- **_Analista de Cloud Junior_** <br>
 - **_Arquiteto de Dados Junior_** <br>
 
 **Jobs gerênciais**
