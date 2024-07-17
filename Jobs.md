@@ -10,6 +10,8 @@
 **Jobs Técnicos**
 
 - **_Analista de Suporte Protheus_** <br>
+- **_Analista de Sistemas Júnior_** <br>
+
 - **_Analista de Infraestrutura Cloud Azure_** <br>
 - **_Especialista Microsoft 365_** <br>
 - **_Administrador Office 365_** <br>
