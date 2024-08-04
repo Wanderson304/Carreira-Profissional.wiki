@@ -18,6 +18,12 @@ _**Azure**_<br>
 - [Azure Data Base Fundamentals]() - **OK**<br>
 - [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br>
 
+**AWS**
+
+1 - [AWS Certified Practitioner](https://aws.amazon.com/pt/certification/certification-prep/) <br>
+2 - [AWS Certified Solutions Architect - Associate](
+https://aws.amazon.com/training/path-architecting/) <br>
+
 **Windows Server Hybrid Administrator Associate**
 
 - [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
@@ -39,13 +45,6 @@ _**Segurança**_ <br>
 - EXIN® Cyber & IT Security Foundation [Faça o Exame Aqui](https://www.exin.com/br-pt/certificacoes/#certifications)<br>
 - EXIN® Information Security Management Professional based on ISO/IEC 27001 - [Faça o exame Aqui](https://embed.exin.totalservices.io/certifications/information-security-management-professional-based-isoiec-27001-exam?language=pt-br) <br> 
 
-**Outras certificações**
-
-**AWS**
-
-1 - [AWS Certified Practitioner](https://aws.amazon.com/pt/certification/certification-prep/) <br>
-2 - [AWS Certified Solutions Architect - Associate](
-https://aws.amazon.com/training/path-architecting/) <br>
 
 
 
