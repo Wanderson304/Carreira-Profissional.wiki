@@ -13,21 +13,18 @@ _**Azure**_<br>
 - [Microsoft 365 Certified Fundamentals](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - **OK**<br>
 - [Microsoft 365 Certified: Endpoint Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
- _ Windows Server Hybrid Administrator Associate_
+**_Banco de Dados Azure_**
+
+- [Azure Data Base Fundamentals]() - **OK**<br>
+- [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br>
+
+**Windows Server Hybrid Administrator Associate**
 
 - [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
 - [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 
 **Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate._ <br>
 Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/windows-server-hybrid-administrator/) <br>
-
-**_Banco de Dados Azure_**
-
-- [Azure Data Base Fundamentals]() - **OK**<br>
-- [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br>
-
-O Exame MS-102 é um requisito para Certificação [[Microsoft 365 Certified: Administrator Expert]] porém é uma trilha excelente para
-se tornar Administrador. <br>
 
 _**Gestão**_ <br>
   - ITIL V3 Foundation ou ITIL V4 Foundation [Faça o Exame AQUI](https://www.pmgacademy.com/produto/exame-online-itil-foundation/?gclid=CjwKCAiAlrSPBhBaEiwAuLSDUCEPm-tIwPYmLw8XsEfVa1D4IrDwRQqIrNm801Nn25wI3O3e722cABoCVwcQAvD_BwE)<br>
