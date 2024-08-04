@@ -94,7 +94,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 ========================================================
  
 - Atrelar a formação Gestão Pública <br>
-  [Gestão Pública](https://github.com/Wanderson304/Gestao-Publico/wiki/Forma%C3%A7%C3%A3o) <br>
+  [Gestão Pública](https://github.com/Wanderson304/Gestao-Publica/wiki) <br>
 
 
 
