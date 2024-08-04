@@ -4,14 +4,6 @@
 
 _**Windows Server**_<br>
 
- _ Windows Server Hybrid Administrator Associate_
-
-- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
-- [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
-
-**Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate._ <br>
-Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/windows-server-hybrid-administrator/) <br>
-
 _**Azure**_<br>
 - [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
 - [Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
@@ -19,7 +11,15 @@ _**Azure**_<br>
 **_Microsoft Office 365_**
 
 - [Microsoft 365 Certified Fundamentals](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - **OK**<br>
-- [Microsoft 365 Messaging Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+- [Microsoft 365 Certified: Endpoint Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
+ _ Windows Server Hybrid Administrator Associate_
+
+- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
+- [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
+
+**Obs:** _após completar os 2 exames acima você ganha a certificação  Windows Server Hybrid Administrator Associate._ <br>
+Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/windows-server-hybrid-administrator/) <br>
 
 **_Banco de Dados Azure_**
 
