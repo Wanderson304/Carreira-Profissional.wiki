@@ -24,7 +24,7 @@ Saiba mais [AQUI](https://learn.microsoft.com/pt-br/credentials/certifications/w
 **_Banco de Dados Azure_**
 
 - [Azure Data Base Fundamentals]() - **OK**<br>
-- [Exam MS-102: Microsoft 365 Administrator](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br>
+- [Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br>
 
 O Exame MS-102 é um requisito para Certificação [[Microsoft 365 Certified: Administrator Expert]] porém é uma trilha excelente para
 se tornar Administrador. <br>
