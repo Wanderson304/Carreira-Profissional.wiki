@@ -1,14 +1,18 @@
 
 **Áreas de atuação**
 
-- **_Suporte ERP Protheus_** <br>
+- **_Analista de Banco de Dados Junior_** <br>
 - **_Administração Azure_** <br>
+- **_Suporte ERP Protheus_** <br>
+
 - **_Administração de Microsoft 365_** <br>
 - **_Gestão de Infraestrutura da TI_** <br>
 - **_Arquitetura de Dados_** <br>
 
 **Jobs Técnicos**
 
+- **_Analista de Cloud Junior_** <br>
+- **_Arquiteto de Banco de Dados Junior_** <br>
 - **_Analista de Suporte Protheus_** <br>
 - **_Analista de Sistemas Protheus Júnior_** <br>
 
@@ -17,8 +21,7 @@
 - **_Administrador Office 365_** <br>
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_Arquiteto de TI (Arquiteto de Soluções)_ Microsoft** <br> 
-- **_Analista de Cloud Junior_** <br>
-- **_Arquiteto de Dados Junior_** <br>
+
 
 **Jobs gerenciais**
 
