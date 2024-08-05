@@ -1,7 +1,7 @@
 
 **Áreas de atuação**
 
-- **_Analista de Banco de Dados Junior_** <br>
+- **_Analista de Banco de Dados_** <br>
 - **_Administração Azure_** <br>
 - **_Suporte ERP Protheus_** <br>
 
@@ -21,7 +21,6 @@
 - **_Administrador Office 365_** <br>
 - **_Especialista Infraestrutura Microsoft_** <br>
 - **_Arquiteto de TI (Arquiteto de Soluções)_ Microsoft** <br> 
-
 
 **Jobs gerenciais**
 
