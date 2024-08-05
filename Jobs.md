@@ -12,6 +12,7 @@
 **Jobs Técnicos**
 
 - **_Analista de Cloud Junior_** <br>
+- **_Analista de Banco de Dados_** <br>
 - **_Arquiteto de Banco de Dados Junior_** <br>
 - **_Analista de Suporte Protheus_** <br>
 - **_Analista de Sistemas Protheus Júnior_** <br>
