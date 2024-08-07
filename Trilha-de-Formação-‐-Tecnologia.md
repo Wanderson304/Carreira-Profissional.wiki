@@ -90,7 +90,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação em Cibersegurança Ofensiva](https://acaditi.com.br/pos-graduacao-em-ciberseguranca-ofensiva-ceh/) - **[[Em Observação]]** <br>
     [Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio](https://www.daryus.com.br/pos-graduacao/mba-gestao-de-riscos-e-continuidade-de-negocios) - **[[Em Observação]]** <br> <br>
-
+    [Cloud & DevOps](https://online.professionalprogramsmit.com/cloud-devops-por?utm_source=Google&utm_medium=c&utm_term=p%C3%B3s%20gradua%C3%A7%C3%A3o%20cloud&utm_location=1031811&utm_network=g&utm_campaign=B-365D_BR_GG_SE_MPE-CD.PT_BRAZIL_NONBRAND&utm_content=NONBRAND&gad_source=1&gclid=Cj0KCQjwtsy1BhD7ARIsAHOi4xa6DQxDfoR5-UpWrD7Gxvwa89VJpxbIxpQUBr3CpZHlA2fG7FLd6AgaAhEPEALw_wcB) <br>
+    [CLOUD ENGINEERING & ARCHITECTURE](https://www.fiap.com.br/mba/mba-em-cloud-engineering-architecture/) <br>
 ========================================================
  
 - Atrelar a formação Gestão Pública <br>
