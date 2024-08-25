@@ -58,6 +58,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br>
    - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_**<br>
+   - **_Pós-graduação em Engenharia DevOps_** <br>
 
    - **_Pós-Graduação MBA em Infraestrutura de Ambientes Críticos, com Ênfase em DATA CENTER_** <br>
    - **_Master em Information Technology em Gestão das Operações e Infraestrutura de TI_** <br>
@@ -72,6 +73,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação MBA em Projetos de Cloud Computing](https://descomplica.com.br/pos-graduacao/tecnologia/mba-online-em-projetos-cloud-computing/?utm_source=ads_google&utm_medium=cpc&utm_campaign=marktech-psq-nonbrand-posgrad-tecnologia&utm_term=destino-curso-tecnologia-cloud-computing&utm_content=destino-curso-tecnologia-cloud-computing&gclid=Cj0KCQjwqrb7BRDlARIsACwGad56AoGiUv80p5ZKEWY4ocdZ5GrCHrO3shTAtHqA3akIL1pG3PcS7hoaAjsUEALw_wcB) <br>
     [Pós-Graduação em Arquitetura de Operações e Segurança em Cloud Computing](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
 [Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
+    [Pós-graduação em Engenharia DevOps](https://faculdadefocus.com.br/curso/pos-graduacao-em-engenharia-devops) <br>
 
   Segurança <br>
    
