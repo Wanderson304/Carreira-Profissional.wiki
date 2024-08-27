@@ -57,6 +57,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br>
+
+   - **_Cloud Services com Ênfase em Microsoft Azure_** <br>
    - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_**<br>
    - **_Pós-graduação em Engenharia DevOps_** <br>
 
@@ -74,6 +76,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-Graduação em Arquitetura de Operações e Segurança em Cloud Computing](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
 [Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
     [Pós-graduação em Engenharia DevOps](https://faculdadefocus.com.br/curso/pos-graduacao-em-engenharia-devops) <br>
+    [Cloud Services com Ênfase em Microsoft Azure](https://www.fetes.online/pos-graduacao/tecnologia/cloud-services-com-enfase-em-microsoft-azure) - [[TOP]]<br>
 
   Segurança <br>
    
