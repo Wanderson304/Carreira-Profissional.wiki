@@ -59,7 +59,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br><br>
 
    - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_**<br>
-   - **_Pós-Graduação Cloud Services com Ênfase em Microsoft Azure_** <br>
    - **_Pós-graduação em Engenharia DevOps_** <br><br>
 
    - **_Pós-Graduação MBA em Infraestrutura de Ambientes Críticos, com Ênfase em DATA CENTER_** <br>
