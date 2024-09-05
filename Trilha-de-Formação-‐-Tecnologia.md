@@ -64,6 +64,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação MBA em Infraestrutura de Ambientes Críticos, com Ênfase em DATA CENTER_** <br>
    - **_Master em Information Technology em Gestão das Operações e Infraestrutura de TI_** <br>
 
+   - **_Pós-Graduação MBA em Governança em Tecnologia da Informação_** <br>
+   - **_Pós-Graduação MBA em Gestão de Riscos e Continuidade de Negocio_** <br>
+
 - **Cursos em Observação** <br>
 
     Infraestrutura e Nuvem<br>
