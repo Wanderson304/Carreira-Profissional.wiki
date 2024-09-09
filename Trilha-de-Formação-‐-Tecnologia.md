@@ -60,6 +60,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br>
    - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br><br>
 
+        [[Analisar a trilha abaixo, conforme o senário atual]]
+
    - **_Pós-Graduação MBA em Infraestrutura de Ambientes Críticos, com Ênfase em DATA CENTER_** <br>
    - **_Master em Information Technology em Gestão das Operações e Infraestrutura de TI_** <br>
 
