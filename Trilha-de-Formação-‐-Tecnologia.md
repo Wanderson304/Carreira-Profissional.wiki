@@ -58,7 +58,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br><br>
 
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_**<br>
-   - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br><br>
+   - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
 
         [[Analisar a trilha abaixo, conforme o senário atual]]
 
