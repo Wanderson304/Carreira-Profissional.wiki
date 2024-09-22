@@ -52,12 +52,13 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
 - **Cursos carreira atual** <br>
 
-   - **_Pós-Graduação MBA em Gestão da Segurança da Informação_** - OK <br>
-   - **_Pós-Graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
-   - **_Pós-Graduação em Cloud Computing_** - OK <br>
+   - **_Pós-graduação MBA em Gestão da Segurança da Informação_** - OK <br>
+   - **_Pós-graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
+   - **_Pós-graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
-   - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_** <br>
-   - **_Pós-Graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
+   - **_Pós-graduação MBA em Projetos de Redes e Computação em Nuvem -  <br> 
+   - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
+   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
 
         [[Analisar próximo curso conforme o senário atual]]
 
@@ -73,6 +74,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 [Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
     [Pós-graduação em Engenharia DevOps](https://faculdadefocus.com.br/curso/pos-graduacao-em-engenharia-devops) <br>
     [Cloud Services com Ênfase em Microsoft Azure](https://www.fetes.online/pos-graduacao/tecnologia/cloud-services-com-enfase-em-microsoft-azure) - [[TOP]]<br>
+   [MBA em Projetos de Redes e Computação em Nuvem](https://cursos.cruzeirodosulvirtual.com.br/pos-mba-em-projetos-de-redes-e-computacao-em-nuvem-cruzeiro/p) <br>
 
   Segurança <br>
    
