@@ -56,9 +56,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
    - **_Pós-graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
-   - **_Pós-graduação MBA em Projetos de Redes e Computação em Nuvem_** -  <br><br>
- 
-   - **_Pós-graduação em Cloud Services com Ênfase em Microsoft Azure_** <br>
+   - **_Pós-graduação em Cloud Services com Ênfase em Microsoft Azure_** <br><br>
+
+   - **_Pós-graduação MBA em Projetos de Redes e Computação em Nuvem_**  <br>
    - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
    - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
 
