@@ -86,7 +86,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     Gestão, Governança, Estratégica e LGPD <br>
      
     [Pós-Graduação MBA em Gestão da TI](https://www.xpeducacao.com.br/pos-graduacao/gestao-de-ti) <br>
-    [Pós-Graduação MBA em gestão de Serviços de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-servicos-de-ti-anhanguera-educacao-a-distancia/p) <br>
+    [Pós-Graduação MBA em Gestão de Serviços de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-servicos-de-ti-anhanguera-educacao-a-distancia/p) <br>
 
     [Pós-Graduação MBA em Gestão de Projetos em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-mba-em-gestao-de-projetos-em-ti/) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
