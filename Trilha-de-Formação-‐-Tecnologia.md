@@ -56,14 +56,13 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
    - **_Pós-graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
-   - **_Pós-graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** <br><br>
-   - **_Pós-Graduação em Projetos de Cloud Computing_** <br>
-   - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br>
-  
+   - **_Pós-Graduação em Projetos de Cloud Computing_** <br><br>
+
+   - **_Pós-Graduação em Cloud Services com Ênfase em Microsoft Azure_** <br>
    - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
-   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
    - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br> <br>
 
+   - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br>
    - **_Pós-Graduação MBA em Gestão de Projetos de TI_** <br>
    - **_Pós-Graduação MBA em Gestão da TI_** <br>
    - **_Pós-Graduação MBA em Governança em Tecnologia da Informação_** <br>
@@ -97,6 +96,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
     [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti) - [[uscs.edu.br]] <br>
+    [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti)
 
     **[[Em Observação]]** <br>
 
