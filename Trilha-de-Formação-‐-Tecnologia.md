@@ -65,7 +65,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br>
    - **_Pós-Graduação MBA em Gestão de Projetos de TI_** <br>
    - **_Pós-Graduação MBA em Gestão da TI_** <br>
-   - **_Pós-Graduação MBA em Governança em Tecnologia da Informação_** <br>
 
         [[Analisar próximo curso conforme o senário atual]]
 
