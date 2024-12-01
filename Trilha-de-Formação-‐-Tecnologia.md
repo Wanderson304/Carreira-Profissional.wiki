@@ -57,10 +57,15 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
    - **_Pós-graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** <br><br>
-
    - **_Pós-Graduação em Projetos de Cloud Computing_** <br>
+   - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br>
+  
    - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
    - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
+   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
+
+   - **_Pós-Graduação MBA em Gestão de Projetos de TI_** <br>
+   - **_Pós-Graduação MBA em Gestão da TI_** <br>
 
         [[Analisar próximo curso conforme o senário atual]]
 
@@ -86,10 +91,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
   
     Gestão, Governança, Estratégica e LGPD <br>
      
-     [Pós-Graduação MBA em Gestão de Serviços de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-servicos-de-ti-anhanguera-educacao-a-distancia/p) <br>
-    [Pós-Graduação MBA em Gestão da TI](https://www.xpeducacao.com.br/pos-graduacao/gestao-de-ti) <br>
+     [Pós-Graduação MBA em Gestão de Serviços de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-servicos-de-ti-anhanguera-educacao-a-distancia/p) <br> [Pós-Graduação MBA em Gestão de Projetos de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-projetos-em-ti-anhanguera-ead-6-meses/p) <br>
+     [Pós-Graduação MBA em Gestão da TI](https://www.xpeducacao.com.br/pos-graduacao/gestao-de-ti) <br>
 
-    [Pós-Graduação MBA em Gestão de Projetos de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-projetos-em-ti-anhanguera-ead-6-meses/p) <br>
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
     [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti) - [[uscs.edu.br]] <br>
 
