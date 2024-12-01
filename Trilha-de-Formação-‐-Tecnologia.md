@@ -58,7 +58,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
    - **_Pós-Graduação em Projetos de Cloud Computing_** <br><br>
 
-   - **_Pós-Graduação em Cloud Services com Ênfase em Microsoft Azure_** <br>
+   - **_Pós-Graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** <br>
    - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
    - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br> <br>
 
