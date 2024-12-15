@@ -59,13 +59,11 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Projetos de Cloud Computing_** <br>
    - **_Pós-Graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** <br>
    - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br><br>
-
-   - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
-   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br> <br>
-
-   - **_Pós-Graduação MBA em Gestão de Projetos de TI_** <br>
    - **_Pós-Graduação MBA em Gestão da TI_** <br>
 
+   - **_Pós-graduação em Arquitetura de Soluções em Cloud Computing_** <br>
+   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
+ 
         [[Analisar próximo curso conforme o senário atual]]
 
 - **Cursos em Observação** <br>
