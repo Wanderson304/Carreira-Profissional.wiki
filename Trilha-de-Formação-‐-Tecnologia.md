@@ -55,8 +55,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação MBA em Gestão da Segurança da Informação_** - OK <br>
    - **_Pós-graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
    - **_Pós-graduação em Cloud Computing_** - OK <br>
-   - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - ... <br>
-   - **_Pós-Graduação em Projetos de Cloud Computing_** <br>
+   - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - OK <br>
+   - **_Pós-Graduação em Projetos de Cloud Computing_** - ... <br>
    - **_Pós-Graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** <br>
    - **_Pós-Graduação MBA em Gestão de Serviços de TI_** <br><br>
    - **_Pós-Graduação MBA em Gestão da TI_** <br>
