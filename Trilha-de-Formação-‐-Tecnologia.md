@@ -61,9 +61,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
    - **_Pós-graduação MBA em Gestão de Serviços de TI_** <br>
    - **_Pós-graduação MBA em Gestão da TI_** <br>
-   - **_Pós-graduação em Arquitetura de Operações e Segurança de Cloud Computing_** <br>
- 
-        [[Analisar próximo curso conforme o senário atual]]
 
 - **Cursos em Observação** <br>
 
