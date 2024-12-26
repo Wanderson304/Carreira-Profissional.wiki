@@ -74,8 +74,9 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
     [Pós-graduação em Engenharia DevOps](https://faculdadefocus.com.br/curso/pos-graduacao-em-engenharia-devops) <br>
     [Pós-graduação em Cloud Services com Ênfase em Microsoft Azure](https://www.fetes.online/pos-graduacao/tecnologia/cloud-services-com-enfase-em-microsoft-azure) - [[TOP]]<br>
    [MBA em Projetos de Redes e Computação em Nuvem](https://cursos.cruzeirodosulvirtual.com.br/pos-mba-em-projetos-de-redes-e-computacao-em-nuvem-cruzeiro/p) <br>
+[Pós-graduação EM Engenharia de Serviços e Sistemas de Cloud Computing](https://estudenapuc.pucpr.br/pos-graduacao/cursos/engenharia-de-servicos-e-sistemas-de-cloud-computing-curitiba/) - [[TOP]] <br>
 
-  Segurança <br>
+  **Segurança** <br>
    
     [Pós-Graduação MBA em Gestão da Segurança da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-gestao-da-seguranca-da-informacao/) - OK <br>
     [Pós-Graduação MBA em Redes de Computadores e Segurança](https://uniciv.com.br/cursos/ead-em-redes-de-computadores-e-seguranca/) <br>
