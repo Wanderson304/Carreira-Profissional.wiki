@@ -59,8 +59,8 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** - ... <br><br>
 
    - **_Pós-graduação MBA em Gestão de Serviços de TI_** <br>
-   - **_Pós-graduação MBA em Gestão da TI_** <br> <br>
-
+   - **_Pós-graduação MBA em Gestão da TI_** <br> 
+   - **_Pós-graduação MBA em Governança da TI_** <br> <br>
 
 - **Cursos em Observação** <br>
 
