@@ -61,6 +61,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
    - **_Pós-graduação MBA em Gestão de Serviços de TI_** <br>
    - **_Pós-graduação MBA em Gestão da TI_** <br> 
+   - **_Pós-graduação MBA em Gestão Estratégica de TI_** <br>
    - **_Pós-graduação MBA em Governança da TI_** <br> <br>
 
 - **Cursos em Observação** <br>
@@ -88,6 +89,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
      
      [Pós-Graduação MBA em Gestão de Serviços de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-servicos-de-ti-anhanguera-educacao-a-distancia/p) <br> [Pós-Graduação MBA em Gestão de Projetos de TI](https://www.posanhanguera.com.br/mba-em-gestao-de-projetos-em-ti-anhanguera-ead-6-meses/p) <br>
      [Pós-Graduação MBA em Gestão da TI](https://www.xpeducacao.com.br/pos-graduacao/gestao-de-ti) <br>
+     [Pós-Graduação MBA em Gestão Estratégica de TI ](https://www.posanhanguera.com.br/mba-em-gestao-estrategica-de-ti-anhanguera-ead-6-meses/p) <br>
 
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
     [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti) - [[uscs.edu.br]] <br>
