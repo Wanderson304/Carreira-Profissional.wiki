@@ -60,7 +60,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-Graduação em Arquitetura de Operações e Segurança em Cloud_** <br><br>
 
    - **_Pós-graduação MBA em Gestão de Serviços de TI_** <br>
-   - **_Pós-graduação MBA em Gestão da TI_** <br> 
+   - **_Pós-graduação MBA em Gestão de TI_** <br> 
    - **_Pós-graduação MBA em Gestão Estratégica de TI_** <br>
    - **_Pós-graduação MBA em Governança da TI_** <br> <br>
 
