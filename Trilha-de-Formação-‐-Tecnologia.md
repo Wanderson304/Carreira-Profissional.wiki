@@ -90,7 +90,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação MBA em Governança em Tecnologia da Informação](https://uniciv.com.br/cursos/ead-em-mba-em-governanca-em-ti/) <br>
     [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti) - [[uscs.edu.br]] <br>
-    [Master em Information Technology em Gestão das Operações e Infraestrutura de TI](https://www.uscs.edu.br/pos/cursos/tecnologia-da-informacao/master-em-information-technology-em-gestao-das-operacoes-e-infraestrutura-de-ti)
 
     **[[Em Observação]]** <br>
 
