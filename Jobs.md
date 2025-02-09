@@ -1,7 +1,7 @@
 
 **Áreas de atuação**
 
-- **_Analista Fiscal Junior (Home Office)_** <br>
+- **_Analista Fiscal Junior (Home Office)_**  - [SAIBA MAIS](https://www.infojobs.com.br/cargo/analista-fiscal) <br>
 - **_Analista de Banco de Dados_** <br>
 - **_Administração Azure_** <br>
 - **_Suporte ERP Protheus_** <br>
