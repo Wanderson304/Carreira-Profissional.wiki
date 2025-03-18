@@ -3,16 +3,15 @@
 
 - **_Administração de Microsoft 365_** <br>
 - **_Gestão de Infraestrutura da TI_** <br>
-- **_Analista de Cloud_** <br>
-- **_Analista de Cloud Azure_** <br>
+- **_Gestão de Cloud_** <br>
 
 **Jobs Técnicos**
 
+- **_Analista de Infraestrutura Cloud_** <br>
 - **_Analista de Cloud Junior_** <br>
-- **_Analista de Banco de Dados_** <br>
-- **_Arquiteto de Banco de Dados Junior_** <br>
-- **_Analista de Suporte Protheus_** <br>
-- **_Analista de Sistemas Protheus Júnior_** <br>
+- **_Analista de Cloud Pleno_** <br>
+- **_Analista de DevOps Junior_** <br>
+- **_Analista de DevOps Kubernetes_** <br>
 
 - **_Analista de Infraestrutura Cloud Azure_** <br>
 - **_Especialista Microsoft 365_** <br>
