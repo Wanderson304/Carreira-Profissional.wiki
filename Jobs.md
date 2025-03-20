@@ -8,9 +8,9 @@
 **Jobs Técnicos**
 
 - **_Analista de Infraestrutura Cloud_** <br>
+- **_Analista de DevOps Junior_** <br>
 - **_Analista de Cloud Junior_** <br>
 - **_Analista de Cloud Pleno_** <br>
-- **_Analista de DevOps Junior_** <br>
 - **_Analista de DevOps Kubernetes_** <br>
 
 - **_Analista de Infraestrutura Cloud Azure_** <br>
