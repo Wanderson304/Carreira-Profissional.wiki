@@ -56,6 +56,7 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Gestão e Arquitetura de Infraestrutura em TI_** - OK <br>
    - **_Pós-graduação em Cloud Computing_** - OK <br>
    - **_Pós-graduação em Projetos e Arquiteturas de Cloud Computing_** - OK <br>
+   - **_Pós-Graduação MBA em Projetos de Cloud Computing_** - [[Em andamento]] <br>
    - **_Pós-graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** - [[Em andamento]] <br><br>
 
    - **_Pós-Graduação MBA em Serviços de Cloud com Ênfase em Kubernetes_** - [[Em andamento]] <br>
@@ -72,11 +73,13 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 
     [Pós-Graduação MBA em Projetos de Cloud Computing](https://descomplica.com.br/pos-graduacao/tecnologia/mba-online-em-projetos-cloud-computing/?utm_source=ads_google&utm_medium=cpc&utm_campaign=marktech-psq-nonbrand-posgrad-tecnologia&utm_term=destino-curso-tecnologia-cloud-computing&utm_content=destino-curso-tecnologia-cloud-computing&gclid=Cj0KCQjwqrb7BRDlARIsACwGad56AoGiUv80p5ZKEWY4ocdZ5GrCHrO3shTAtHqA3akIL1pG3PcS7hoaAjsUEALw_wcB) <br>
     [Pós-Graduação em Arquitetura de Operações e Segurança em Cloud Computing](https://unicarioca.edu.br/cursos/pos-graduacao/computacao-em-nuvem-arquiteto-de-operacoes-e-seguranca/) <br>
-[Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
+
     [Pós-graduação em Engenharia DevOps](https://faculdadefocus.com.br/curso/pos-graduacao-em-engenharia-devops) <br>
     [Pós-graduação em Cloud Services com Ênfase em Microsoft Azure](https://www.fetes.online/pos-graduacao/tecnologia/cloud-services-com-enfase-em-microsoft-azure) - [[TOP]]<br>
    [MBA em Projetos de Redes e Computação em Nuvem](https://cursos.cruzeirodosulvirtual.com.br/pos-mba-em-projetos-de-redes-e-computacao-em-nuvem-cruzeiro/p) <br>
-[Pós-graduação em Engenharia de Serviços e Sistemas de Cloud Computing](https://estudenapuc.pucpr.br/pos-graduacao/cursos/engenharia-de-servicos-e-sistemas-de-cloud-computing-curitiba/) - [[TOP]] <br>
+
+    [Pós-graduação em Engenharia de Serviços e Sistemas de Cloud Computing](https://estudenapuc.pucpr.br/pos-graduacao/cursos/engenharia-de-servicos-e-sistemas-de-cloud-computing-curitiba/) - [[TOP]] <br>
+    [Pós-Graduação em Arquitetura de Soluções em Cloud Computing](https://unyleya.edu.br/pos-graduacao-ead/curso/mba-em-arquitetura-de-solucoes-na-nuvem) <br>
 
   **Segurança** <br>
    
@@ -105,10 +108,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
 - Atrelar a formação Gestão Pública <br>
   [Gestão Pública](https://github.com/Wanderson304/Gestao-Publica/wiki) <br>
 
-
-
- 
- 
 
 
 
