@@ -60,7 +60,6 @@ Realizar os cursos abaixo de acordo com a posição atual.<br>
    - **_Pós-graduação em Serviços de Cloud com Ênfase em Microsoft Azure_** - [[Em andamento]] <br><br>
 
    - **_Pós-Graduação MBA em Serviços de Cloud com Ênfase em Kubernetes_** - [[Em andamento]] <br>
-   - **_Pós-graduação em Engenharia de Serviços e Sistemas de Cloud Computing_** <br>
    - **_Pós-Graduação em Arquitetura de Soluções em Cloud Computing_** <br>
 
  
