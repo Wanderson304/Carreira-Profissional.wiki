@@ -5,13 +5,16 @@
 _**Windows Server**_<br>
 
 _**Azure**_<br>
-- [Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
-- [Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
+- [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
+- [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
+- [Microsoft Azure Architect Technologies]() <br>
 
 **_Microsoft Office 365_**
 
 - [Microsoft 365 Certified Fundamentals](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - **OK**<br>
+- [Exame MS-102: Administrador do Microsoft 365]() <br>
 - [Microsoft 365 Certified: Endpoint Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+- [Microsoft 365 Certified Microsoft 365 Administrator Expert](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **_Banco de Dados Azure_**
 
