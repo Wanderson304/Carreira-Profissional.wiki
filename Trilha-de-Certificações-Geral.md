@@ -19,6 +19,8 @@ _**Windows Server**_<br>
 _**Azure**_<br>
 - [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
+- [Como administrar a infraestrutura de núcleo híbrido do Windows Server]() <br>
+- [Designing and Implementing Microsoft Azure Networking Solutions]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
 
 **_Banco de Dados Azure_**
