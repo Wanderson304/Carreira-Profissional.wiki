@@ -20,6 +20,7 @@ _**Azure**_<br>
 - [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
+- [Microsoft Azure Azure DevOps Engineer Expert]() <br>
 
 **_Banco de Dados Azure_**
 
