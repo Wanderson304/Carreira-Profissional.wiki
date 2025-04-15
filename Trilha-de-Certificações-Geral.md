@@ -19,6 +19,7 @@ _**Windows Server**_<br>
 _**Azure**_<br>
 - [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
+- [Microsoft Azure Virtual Desktop Specialty]() <br>
 - [Microsoft Azure Network Engineer Associate]() <br><br>
 
 - [Microsoft Azure Architect Technologies]() <br>
