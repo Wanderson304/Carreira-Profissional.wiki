@@ -21,8 +21,8 @@ _**Azure**_<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
 - [Microsoft Azure Virtual Desktop Specialty]() <br>
 - [Microsoft Azure Network Engineer Associate]() <br><br>
-
 - [Microsoft Azure Architect Technologies]() <br>
+
 - [Microsoft Azure Azure DevOps Engineer Expert]() <br>
 - [Microsoft Azure Security Engineer Associate]() <br>
 
