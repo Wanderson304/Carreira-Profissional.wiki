@@ -7,11 +7,12 @@
 - [Microsoft 365 Certified Fundamentals](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - **OK**<br>
 - [Microsoft 365 Certified Teams Administrator Associate]() <br>
 - [Exame MS-102: Administrador do Microsoft 365]() <br>
-- [Microsoft 365 Certified Microsoft 365 Administrator Expert](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - [[Ganha após completar os Itens 2 e 3]]<br>
+- [Microsoft 365 Certified Microsoft 365 Administrator Expert](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) - [[Ganha após completar os Itens 2 e 3]]<br><br>
+
+- [Microsoft 365 Certified Administrador de identidade e acesso da Microsoft]() <br>
 - [Microsoft 365 Certified: Endpoint Administrator Associate](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br><br>
 
 - [SC-200: Microsoft Security Operations Analyst]() <br>
-- [SC-300: Administrador de identidade e acesso da Microsoft]() <br>
 - [SC-400: Administrador da Proteção de Informações da Microsoft]() <br>
 
 _**Windows Server**_<br>
