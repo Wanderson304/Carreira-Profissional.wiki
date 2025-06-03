@@ -23,9 +23,7 @@ _**Azure**_<br>
 - [Microsoft Azure Virtual Desktop Specialty]() <br>
 - [Microsoft Azure Network Engineer Associate]() <br><br>
 - [Microsoft Azure Architect Technologies]() <br>
-
 - [Microsoft Azure Azure DevOps Engineer Expert]() <br>
-- [Microsoft Azure Security Engineer Associate]() <br>
 
 **_Banco de Dados Azure_**
 
