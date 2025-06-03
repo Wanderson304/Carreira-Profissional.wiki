@@ -20,8 +20,11 @@ _**Windows Server**_<br>
 _**Azure**_<br>
 - [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() - **OK**<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - [Preparatorio]() <br>
-- [Microsoft Azure Virtual Desktop Specialty]() <br>
+- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br><br>
+
+- [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 - [Microsoft Azure Network Engineer Associate]() <br><br>
+- [Microsoft Azure Virtual Desktop Specialty]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
 - [Microsoft Azure Azure DevOps Engineer Expert]() <br>
 
