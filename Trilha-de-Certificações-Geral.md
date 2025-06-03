@@ -24,9 +24,7 @@ _**Azure**_<br>
 
 - [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 - [Microsoft Azure Network Engineer Associate]() <br><br>
-- [Microsoft Azure Virtual Desktop Specialty]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
-- [Microsoft Azure Azure DevOps Engineer Expert]() <br>
 
 **_Banco de Dados Azure_**
 
