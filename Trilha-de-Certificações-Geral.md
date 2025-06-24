@@ -18,9 +18,9 @@
 _**Windows Server e Azure**_<br>
 
 - [Microsoft Azure Fundamentals Exame AZ-900](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals?wt.mc_id=learningredirect_certs-web-wwl) - **OK**<br>
-- [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - ... <br>
-- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br><br>
+- [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - ... <br><br>
 
+- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
 - [Exame AZ-801: Configurar serviços avançados híbridos do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-801/) <br>
 - [Microsoft Azure Network Engineer Associate]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
