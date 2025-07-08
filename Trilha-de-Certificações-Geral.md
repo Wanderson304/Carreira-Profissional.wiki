@@ -21,8 +21,7 @@ _**Windows Server e Azure**_<br>
 - [Microsoft Azure Administrator Exame AZ-104](https://docs.microsoft.com/en-us/learn/certifications/azure-administrator?wt.mc_id=learningredirect_certs-web-wwl) - ... <br>
 - [Microsoft Azure Database Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/) <br><br>
 
-- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br><br>
-
+- [Exame AZ-800: Como administrar a infraestrutura de núcleo híbrido do Windows Server](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-800/) <br>
 - [Microsoft Azure Network Engineer Associate]() <br>
 - [Microsoft Azure Architect Technologies]() <br>
 
